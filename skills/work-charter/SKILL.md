@@ -1,6 +1,6 @@
 ---
 name: work-charter
-description: Carry an authorized outcome through planning, delivery, review, correction and handoff. Use to assess or continue Direct, Team or Phased work when coordination or recovery matters; keep ordinary work lightweight.
+description: Carry an authorized outcome through Direct delivery or a flexible Team of coordinated workstreams, including review, recovery and handoff. Recover older arrangements from their agreements.
 ---
 
 # Work Charter
@@ -16,23 +16,27 @@ read-only and user-fixed boundaries. For delivery, identify the final user resul
 earliest useful complete result and acceptance floor in the intended environment.
 
 The delivery owner chooses a sufficient route, reuses capabilities, implements,
-verifies and repairs. Compare remaining cost including delay, user attention,
-coordination and maintenance. Reconsider a failed premise before further investment.
+verifies and repairs. Within agreed priorities and delegated authority, choose the next work, its
+order and depth by comparing the expected contribution of further work to the
+outcome over the relevant time horizon with its remaining cost, including delay,
+rework and review, user attention, coordination, maintenance and useful outcomes
+displaced. Keep agreed scope and acceptance, user-fixed requirements and
+applicable protections as constraints; a newly proposed protection names its
+actual exposure and consequence. Plans, inventories and checks do not create
+acceptance requirements merely by listing work. Reduce, defer or stop
+discretionary work when that comparison changes, and explain material changes
+in the delivery. Reconsider a failed premise before further investment.
 Continue authorized work to acceptance; report the result, gap and next action.
 
 ## Least Sufficient Work Arrangement
 
-| Arrangement | Responsibility |
-| --- | --- |
-| Direct, the ordinary default | D owns exploration, planning, implementation, checks, repair and delivery. |
-| Phased, when selected | O owns goals, priorities, cross-workstream tradeoffs and agreed outcome acceptance; workstreams default to Direct. |
-| Team, when selected | P owns the contract and acceptance; E implements and verifies; independent R reviews where required. |
+**Direct.** One delivery owner investigates, plans, implements, checks, repairs and delivers. Use independent review when the applicable impact or agreement requires it. Ordinary Direct work uses the current task.
 
-Use the approved arrangement and its existing decision and writer owners.
-Use Team when a separate owner must hold the workstream contract and acceptance;
-otherwise keep the workstream Direct.
-New formal agreements may use arrangement-v2 in their existing carrier;
-ordinary Direct work uses the current task or project owner.
+**Team.** One orchestrator (O) coordinates one or more delivery threads. Start with the responsibilities that exist. At startup identify the owners, bounds on parallel work and the integration owner. Within the agreed scope and resources, add, combine or retire workstreams as dependencies and coordination costs change. Each thread owns its assigned result. Give overlapping work one accountable writer. Transfer that responsibility explicitly before another thread writes.
+
+O owns goals, cross-workstream priorities, material cost or scope tradeoffs and delegated outcome acceptance. Each delivery owner chooses the order and depth of work within the assignment by comparing the remaining user impact with further cost. The original author repairs. An independent R reviews when required. Decisions and acceptance reserved to the user stay with the user.
+
+Use Team as soon as orchestration and delivery are assigned to separate threads, including O plus one delivery owner. New formal agreements use `arrangement-v3` in the existing carrier. Recover previous agreements from their recorded format, approved responsibilities and frozen selections. Resolve an ambiguous unversioned agreement with its decision owner before dependent role selection.
 
 ## Shared Protections And Method Autonomy
 
@@ -74,7 +78,7 @@ authority. Keep proposed rules outside active instructions.
 | Review, findings and acceptance | [Review Input](references/coordination-and-recovery.md#review-input-at-any-level) |
 | Knowledge maintenance and optional Project Docs cooperation | [Project Knowledge Cooperation](references/coordination-and-recovery.md#optional-project-knowledge-cooperation) |
 | Changed instructions, resumption or legacy recovery | [Context-Switch Recovery](references/coordination-and-recovery.md#context-switch-recovery) |
-| Selected Team, Phased or legacy contract detail | [Phased And Compatibility](references/standard-ope.md) |
+| Recorded older Team, Phased, Flat or Standard agreement | [Recorded agreements](references/standard-ope.md) |
 | An explicitly selected model policy | [Role-Model Configuration](references/role-model-configuration.md) |
 
 Use the host's permitted model selection when no model policy was selected.

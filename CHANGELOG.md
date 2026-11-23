@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.13.0
+
+- Use Direct or a flexible Team for new tasks. Preserve prior agreements and existing model configuration keys.
+- Record what a manual recovery restored and how a later run reaches a workflow repair.
 ## v0.12.0
 
 - Keep current guidance compact and load legacy agreements and model configuration as needed.
@@ -561,7 +565,7 @@ coordination.
 
 ### Highlights
 
-- Publishes the independently versioned `junwei529/work-charter` repository.
+- Publishes the independently versioned `eddiez529/work-charter` repository.
 - Preserves the installable 5-file Work Charter package byte for byte from the
   recorded migration source.
 - Includes deterministic SOURCE qualification for selection and activation,

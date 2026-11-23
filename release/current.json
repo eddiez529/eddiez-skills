@@ -1,4 +1,4 @@
 {
-  "version": "0.12.0",
-  "candidate": "release/v0.12.0-candidate.json"
+  "candidate": "release/v0.13.0-candidate.json",
+  "version": "0.13.0"
 }

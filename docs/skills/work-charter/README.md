@@ -1,6 +1,6 @@
 # Work Charter
 
-Current source: v0.12.0. [State](STATE.md#current-candidate) links to the release; [verification](VERIFICATION.md#current-candidate) records source checks, local installation and fresh-run loading.
+Current source: v0.13.0. [State](STATE.md#current-candidate) identifies the candidate and [Verification](VERIFICATION.md#current-candidate) defines its evidence scope.
 
 ## Retained Documentation
 
@@ -10,7 +10,7 @@ knowledge cooperation and a shared user-confirmation protection. Its
 
 The [v0.11.0 revision](STATE.md#v0110-current-work)
 reorganizes portable workflow and host responsibilities without adding step gates.
-[v0.11.0 publication](https://github.com/junwei529/work-charter/releases/tag/v0.11.0) was verified on 2026-11-07. The
+[v0.11.0 publication](https://github.com/eddiez529/work-charter/releases/tag/v0.11.0) was verified on 2026-11-07. The
 [candidate](../../../release/v0.11.0-candidate.json) is a pre-effect snapshot;
 State and Verification own actual review and managed-installation evidence.
 Model policy is optional for new use unless explicitly selected. Existing selected

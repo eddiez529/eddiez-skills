@@ -1,0 +1,34 @@
+{
+  "candidate_state": "INSTALLED_LOCAL_NOT_PUBLISHED",
+  "evidence_states": {
+    "fresh_loading": "VERIFIED_READ_ONLY_RUN",
+    "installation": "VERIFIED_LOCAL_INSTALLATION",
+    "publication": "NOT_PERFORMED",
+    "semantic_review": "PASS_WITH_USER_RELAYED_INDEPENDENT_REASSESSMENT",
+    "source_checks": "PASS_SOURCE_ONLY"
+  },
+  "lineage": {
+    "previous_version": "0.12.0",
+    "source_commit": "5e37a720e31a1e8e03e0835c070f7981d0554fd7"
+  },
+  "package": {
+    "file_count": 8,
+    "files": [
+      "SKILL.md",
+      "agents/openai.yaml",
+      "assets/role-models.default.yaml",
+      "assets/work-charter.md",
+      "references/coordination-and-recovery.md",
+      "references/legacy-agreements.md",
+      "references/role-model-configuration.md",
+      "references/standard-ope.md"
+    ],
+    "path": "skills/work-charter",
+    "sha256": "9748a4b640c14f64985a8b1944c81aa956e5a5bb24ba179b5cbac0ccdcf42679",
+    "tree": "1aae21beac70a300afc5eed712b70770d980d05b"
+  },
+  "product": "work-charter",
+  "public_identity": "eddiez529/work-charter",
+  "schema": "work-charter-local-release-candidate/v1",
+  "version": "0.12.1"
+}

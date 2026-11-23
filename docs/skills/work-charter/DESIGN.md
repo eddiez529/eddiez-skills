@@ -1,5 +1,8 @@
 # Work Charter Design
 
+## v0.13.0 flexible Team
+
+A separate orchestrator and one or more delivery owners form a Team. Scope and written authority determine roles, parallel work and acceptance. [The arrangement](../../../skills/work-charter/SKILL.md#least-sufficient-work-arrangement) and [selected model policy](../../../skills/work-charter/references/role-model-configuration.md) govern new agreements. Earlier design entries describe their recorded releases.
 ## v0.12.0 compact rules and core safeguards
 
 Current entries are short, history is linked, and conditional details load only for their actual use. Standing-rule decisions stay with the user. Core source evaluation uses a small declared scenario set and source-grounded independent answers rather than fixed legacy sentences. Remaining prose receives human review.

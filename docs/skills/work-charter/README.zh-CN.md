@@ -1,6 +1,6 @@
 # Work Charter
 
-当前源码为 v0.12.0。[状态](STATE.md#current-candidate)提供发布入口，[验证](VERIFICATION.md#current-candidate)记录源码检查、本机安装和新运行加载。
+当前源码为 v0.13.0。[状态](STATE.md#current-candidate)标识候选，[验证](VERIFICATION.md#current-candidate)说明证据范围。
 
 ## 历史文档
 
@@ -8,7 +8,7 @@
 [候选](../../../release/v0.11.1-candidate.json)记录应用前的源码身份。
 
 [v0.11.0修订](STATE.md#v0110-current-work)重组公开通用流程与宿主职责。
-[v0.11.0发布](https://github.com/junwei529/work-charter/releases/tag/v0.11.0)于2026-11-07读回确认。
+[v0.11.0发布](https://github.com/eddiez529/work-charter/releases/tag/v0.11.0)于2026-11-07读回确认。
 [候选](../../../release/v0.11.0-candidate.json)保留实施前快照，实际审查与受管安装证据由State和Verification承接。
 新使用默认不要求模型策略；明确选择后按该策略执行。旧合同已选策略、完整模型值、冻结组合及真实边界保留。
 

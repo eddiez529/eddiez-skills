@@ -1,18 +1,16 @@
 # Work Charter
 
-**v0.12.0** keeps current guidance compact and decisions tied to actual effects.
+**v0.13.0.** New work uses Direct or a flexible Team.
 
 [简体中文](README.zh-CN.md)
 
-**[Latest release](https://github.com/junwei529/work-charter/releases/latest)**
+**[Latest release](https://github.com/eddiez529/work-charter/releases/latest)**
 · [Current state](docs/skills/work-charter/STATE.md#current-candidate) · [Verification](docs/skills/work-charter/VERIFICATION.md#current-candidate)
 
 Keep complex AI projects moving across handoffs—and through to delivery.
 
 Work Charter is a portable collaboration Skill distributed in Codex Skill format. Its common workflow needs no private global rules or host-specific task API; actual cross-host integration must still be verified. It helps you choose
-Direct, Team, or Phased work according to the result, real constraints, review
-needs, and how you want to participate. An existing approved agreement remains
-in force until its owner changes it.
+Direct for one responsible thread or Team for a separate orchestrator and one or more delivery threads. Existing agreements carry their approved responsibilities until the owner changes them.
 
 It reuses known facts, inspects only authorized scope, and asks only questions
 whose answers change the arrangement or a protected decision. Ordinary small
@@ -23,8 +21,7 @@ tasks need no Charter or extra questionnaire.
 | Arrangement | How it works | When it helps |
 |---|---|---|
 | **Direct** | One Deliverer (D / `primary`) completes the work; add a current-task agreement, durable recovery anchor, or independent review only when needed. | Short or sustained delivery, including risk that needs targeted independent review. |
-| **Team** | A Planner owns the agreement and acceptance; an Executor implements; an independent Reviewer checks the actual product when requested or required. | A demonstrated need for independent contract acceptance or dedicated coordination; contributor count alone is insufficient. |
-| **Phased** | O owns goals, priorities and agreed outcome acceptance; each workstream defaults to Direct plus necessary R, with Team only where justified. | Consequential work across several dependent phases. |
+| **Team** | O coordinates one or more delivery owners and makes cross-workstream tradeoffs. Each author implements and repairs, and an independent R reviews where required. | Choose when orchestration and delivery belong to separate threads. Add or retire workstreams as needs change. |
 
 New agreements directly describe the work arrangement and the conditions that
 matter. You do not need to choose a level number. Use the least sufficient
@@ -43,11 +40,7 @@ Conditional questions settle:
 - **Progression:** how far already-approved work continues without user intervention.
 - **Execution boundaries:** real permission, workspace, data, cost and effect limits.
 
-These are parts of one agreement, not arbitrary feature switches. Required review
-and authority boundaries cannot be disabled. An approved same-scope repair can
-go from R to the original author and back to the same valid R. P accepts stable
-implementation results only in selected Team or unchanged older contracts; planning products retain their designated approval
-route. A preauthorized first E-to-R handoff also avoids routine relay.
+The original author repairs and the same valid R reviews the affected result. The designated owner accepts within delegated authority, preserving user-reserved decisions.
 Independent context and continuous progress are separate choices.
 
 Continuous work covers execution, checks, review, repair, acceptance and the next
@@ -67,8 +60,7 @@ or nested O follows from this structure.
 
 The working source adds an optional responsibility map for knowledge maintenance;
 see [current source state](docs/skills/work-charter/STATE.md#current-candidate).
-D/E normally completes the execution-knowledge loop, P/O handles its actual contract
-or cross-workstream responsibilities, and R independently inspects relevant impact.
+Delivery owners check and maintain evidence within their scope. O handles cross-workstream decisions and R inspects relevant impact.
 Project Docs may supply knowledge methods when available and needed. Either Skill
 works alone. New or substantively changed standing project rules need the user's
 confirmation; ordinary document maintenance does not gain a new approval step.
@@ -101,13 +93,11 @@ author and acceptance owner. Prior review is not authorship, but R must not
 independently review a product or design decision it materially authored.
 Context reuse is not a cache-hit or cost guarantee.
 
-- **Deliverer (D / `primary`):** Owns clarification, exploration, planning, implementation, repair, verification and delivery, including inside Phased.
-- **Orchestrator (Phased):** Owns project direction and phase acceptance.
-- **Planner (selected Team, standalone or inside Phased):** Defines an executable agreement and accepts results. Team's Planner is its highest owner.
-- **Executor:** Implements, checks, repairs, and delivers authorized work.
+- **Delivery owner:** Owns investigation, design, implementation, repair and delivery in Direct or in an assigned Team workstream.
+- **Team orchestrator:** Owns direction, priorities, integration assignments and delegated acceptance.
 - **Reviewer:** Independently inspects an actual direction, plan, or implementation product against applicable instructions, the agreement, and evidence. The original author corrects findings; the same valid Reviewer rechecks.
 
-Formal Team/Phased work that must continue after an upstream turn ends normally
+Team work that must continue after an upstream turn ends normally
 uses independently addressable role tasks and an authorized route that starts
 the recipient's next turn. Result arrival alone is insufficient. Direct short
 review and bounded evidence subagents remain useful within an active parent.
@@ -132,23 +122,16 @@ User configuration takes priority over package defaults. Changes apply to tasks 
 
 | Responsibility | Package default |
 |---|---|
-| Standalone/Phased Deliverer; selected Team Planner; Phased Orchestrator | `gpt-6-astra` · `high` |
-| Selected Team Executor; unchanged arrangement-v1 Phased Planner/Executor | `gpt-6.1-sol` · `xhigh` |
+| Direct and Team delivery owners, and Team O | See the primary and orchestrator presets in the [package YAML](skills/work-charter/assets/role-models.default.yaml). |
 | Any enabled independent Reviewer | `gpt-6-astra` · `medium` |
 
-For a major planning tradeoff or difficult implementation judgment, an
-authorized delivery may explicitly choose a complete `gpt-6-astra`/`high`
-combination for P or E. A Reviewer default is used only when review is actually
-enabled. A different provider needs supported parameters for that provider;
-OpenAI effort names are not universal.
+An authorized new task may select a complete provider, model and supported parameters for an actual responsibility. Enable a reviewer binding when review applies.
 
 These are package presets. The task creation process must verify what is actually used; see the [default configuration file](skills/work-charter/assets/role-models.default.yaml) for the complete configuration.
 
 ## An example
 
-For a task that must survive a handoff, Direct may need a durable recovery
-anchor. If separate implementation and acceptance would help, consider Team.
-If several phases need shared direction, consider Phased.
+A single delivery owner can carry a long-running Direct task across a checkpoint. When a separate O coordinates one or more delivery owners, choose Team. Name the initial workstreams and their integration boundary.
 
 Independent review can cover an implementation, an executable plan, or an
 overall direction when that product exists. Required review cannot be switched
@@ -160,7 +143,7 @@ dependent action.
 ```text
 $work-charter
 This project will take several conversations to complete.
-Recommend Direct, Team, or Phased work from what is already known.
+Recommend Direct or Team from the actual division of responsibility.
 Explain the outcome, needed responsibilities, review, recovery and cost. Resolve model policy only if selected or explicitly required.
 ```
 
@@ -258,8 +241,7 @@ single owner of complete default values. Model schema v2 has `roles`,
 `arrangement_overrides` for `direct`/`team`/`phased`, and optional
 `legacy_level_overrides` for unchanged old contracts. Arrangement maps select
 actual responsibilities; there is no model table for every feature combination.
-The Skill release version, `contract_format: arrangement-v2` (arrangement-v1 remains compatible), configuration
-schema and frozen delivery values are distinct identities.
+The package version, new formal agreement format `arrangement-v3`, model schema and frozen delivery values are distinct identities.
 
 Use the contract's exact explicit file, else the existing
 `~/.config/work-charter/role-models.yaml`, else package defaults. No user file is
@@ -270,9 +252,7 @@ source use arrangement then general role, preceded by exact legacy level only
 for an old contract. User general values beat package-specific defaults. Missing
 primary values may preserve host selection; never borrow P or E values.
 
-Schema v1 remains readable. New Team/Phased can interpret its l3/l4 candidates;
-new Direct needs equal effective l0/l1/l2 candidates or all missing. Differing
-objects or a present/missing mix require a decision, not silent fallback. A
+Schema v1 remains readable. For v3 delivery owners and their reviewers compare effective l0/l1/l2 objects. O and planning review use l4. Different candidates or a present/missing mix require a decision. A
 separately authorized file conversion preserves every old level object in the
 compatibility section and asks for an ambiguous new Direct default.
 
@@ -286,7 +266,7 @@ owns the exact matrix, whole-object priority, v1 interpretation and stops.
 
 The first independent version is `v0.3.0`. Its historical local candidate is
 described by [`release/v0.3.0-candidate.json`](release/v0.3.0-candidate.json);
-its public identity is `junwei529/work-charter`. Exact candidate C was accepted
+its public identity is `eddiez529/work-charter`. Exact candidate C was accepted
 and is bound by [`release/v0.3.0-local-release-receipt.json`](release/v0.3.0-local-release-receipt.json),
 so `LOCAL_RELEASE_READY` is `VERIFIED`. `PUBLIC_RELEASE` is `VERIFIED` for
 immutable public commit `b655c1aa42acc8c68b70e87c4c228445c5182d8b`, annotated
@@ -351,7 +331,7 @@ own identity, permission and postflight checks.
 
 ## Future immutable-source lifecycle
 
-Use an exact immutable checkout of `junwei529/work-charter` as `--source` and
+Use an exact immutable checkout of `eddiez529/work-charter` as `--source` and
 an explicit destination. Commands are dry-run plans unless `--apply` is added:
 
 ```powershell

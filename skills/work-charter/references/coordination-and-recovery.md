@@ -14,9 +14,7 @@ A summary is a locator; inspect the original evidence needed for the decision.
 
 ## First Adoption And Durability
 
-Ordinary Direct uses the current task agreement. Reuse approved work and suitable
-existing owners. Recommend Team only when a separate contract/acceptance owner
-serves the work, and Phased when cross-workstream goal coordination is needed.
+Ordinary Direct uses the current task agreement. Use Team when a separate O coordinates one or more delivery owners. Reuse approved work and suitable existing owners.
 Use existing authority when it already covers the selected responsibilities.
 Return only unresolved responsibility or effect choices to their decision owner.
 
@@ -100,9 +98,7 @@ including transfer, deployment, recovery, coordination and user attention.
 Failed premises, repeated non-progress or duplicated capability trigger comparison
 of concrete alternatives.
 
-D researches in-scope route choices. O handles goal, priority, cross-workstream
-and total-cost decisions early enough to guide investment, then accepts agreed
-outcomes. Selected Team uses P's contract and acceptance duties.
+The delivery owner researches and ranks in-scope choices against the user's outcome. O resolves cross-workstream tradeoffs and total cost early enough to guide investment and accepts delegated outcomes.
 R researches evidence for its judgment while the author retains design choice.
 
 Stop research when the evidence supports the current in-scope route choice;
@@ -132,10 +128,11 @@ mechanism-relevant change or that known-transient policy, do not repeat the same
 request body. Irreversible or quota-consuming actions require a mechanism-based
 success case; diagnostic value alone cannot justify them.
 
-D owns the next-action decision; E does so within a selected Team contract.
+The assigned delivery owner chooses and explains the next recovery action.
 Refer a reserved scope, cost or effect choice to the existing decision owner.
 Build recurring recovery into existing product mechanisms for a concrete recurring
 need.
+For a recurring failure or a recovery that required a manual workaround, use the existing delivery record to say what was restored. If only this run was recovered, identify the condition under which it can fail again. If the normal workflow was repaired, name the entry point through which a later run will use the fix.
 
 <a id="work-allocation-and-optional-collaborators"></a>
 <a id="managed-workstream-and-multiple-worktrees"></a>
@@ -160,10 +157,8 @@ the actual task owner and project write routes.
 
 | Actual role | Knowledge responsibility |
 |---|---|
-| Direct D | Consult methods, check conditions, gather evidence, distill useful lessons, maintain the proper owner and verify reuse |
-| Team E | Do that for execution methods and failure precedents within its assigned write surface |
-| Team P | Reuse knowledge in planning, own contract/design rationale, check relevant maintenance at acceptance |
-| Phased O | Handle cross-workstream lessons and ownership conflicts through an existing shared writer |
+| Direct or Team delivery owner | Consult methods, gather evidence, repair recurring workflows and verify reuse on the assigned write surface |
+| Team O | Resolve cross-workstream priorities and ownership conflicts, and check relevant maintenance at acceptance |
 | Independent R | Inspect relevant rules, evidence, generalization and discovery paths; return findings to the author |
 
 Use the assigned writer for updates. Apply Project Rule Decisions to standing-rule
@@ -176,9 +171,7 @@ author; saving, discoverability and observed reuse are separately evidenced.
 Continue the approved outcome through implementation, checks, required review,
 same-scope repair and agreed acceptance. Internal steps use the existing outcome
 authorization; preserve user-fixed planning-only and next-phase boundaries.
-Direct D receives findings and repairs. Selected Team normally routes
-E → R → original E → same valid R, with P accepting the stable result.
-Actual old contracts with explicit P routing use the compatibility branch.
+The original author receives findings and repairs. Reuse the same valid independent reviewer. Team O handles cross-workstream exceptions and delegated acceptance. Recover a different recorded agreement through its compatibility branch.
 
 A handoff identifies recipient, current checkpoint, requested action/result and
 usable return route. Choose an authorized carrier whose capability supports that
@@ -260,10 +253,7 @@ unresolved material dispute within existing authority.
 
 <a id="planner-executor-and-reviewer"></a>
 <a id="planner-executor-and-reviewer-l3"></a>
-Team P accepts the stable contract result; E repairs; R reviews. Planning findings
-return to the original O/P author. Direct uses D and required R. Route ordinary
-repairs directly; return only genuine scope or acceptance exceptions upstream.
-Old explicit routes are in [Phased And Compatibility](standard-ope.md).
+The original delivery owner repairs implementation findings. Planning findings return to the planning author. R reviews the stable result and the designated owner accepts it within delegated authority. Recover earlier explicit routes through [recorded agreements](standard-ope.md).
 
 For a genuine acceptance dependency, deliver one checkpoint-bound disposition:
 accepted with the next authorized action, accepted with no action, correction,

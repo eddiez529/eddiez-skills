@@ -318,7 +318,7 @@ def main():
         current_candidate.get("schema") == "work-charter-local-release-candidate/v1"
         and current_candidate.get("product") == "work-charter"
         and current_candidate.get("version") == "0.5.0"
-        and current_candidate.get("public_identity") == "junwei529/work-charter"
+        and current_candidate.get("public_identity") == "eddiez529/work-charter"
         and current_candidate.get("candidate_state") == "PENDING_INDEPENDENT_REVIEW"
         and current_candidate.get("package", {}).get("file_count") == 6
         and current_candidate.get("package", {}).get("files") == sorted(EXPECTED_FILES)
@@ -479,7 +479,7 @@ def main():
         successor.get("schema") == "work-charter-local-release-candidate/v1"
         and successor.get("product") == "work-charter"
         and successor.get("version") == "0.11.1"
-        and successor.get("public_identity") == "junwei529/work-charter"
+        and successor.get("public_identity") == "eddiez529/work-charter"
         and successor.get("candidate_state") == "PENDING_INDEPENDENT_REVIEW"
         and successor.get("human_release_notes_review") == "PENDING"
         and successor.get("release_notes") == "CHANGELOG.md"
@@ -693,7 +693,7 @@ def main():
         v041_candidate.get("schema") == "work-charter-local-release-candidate/v1"
         and v041_candidate.get("product") == "work-charter"
         and v041_candidate.get("version") == "0.4.1"
-        and v041_candidate.get("public_identity") == "junwei529/work-charter"
+        and v041_candidate.get("public_identity") == "eddiez529/work-charter"
         and v041_candidate.get("candidate_state") == "PENDING_INDEPENDENT_REVIEW"
         and v041_candidate.get("package")
         == {
@@ -725,7 +725,7 @@ def main():
         v040_candidate.get("schema") == "work-charter-local-release-candidate/v1"
         and v040_candidate.get("product") == "work-charter"
         and v040_candidate.get("version") == "0.4.0"
-        and v040_candidate.get("public_identity") == "junwei529/work-charter"
+        and v040_candidate.get("public_identity") == "eddiez529/work-charter"
         and v040_candidate.get("candidate_state") == "PENDING_INDEPENDENT_REVIEW"
         and v040_candidate.get("package")
         == {
@@ -751,7 +751,7 @@ def main():
         historical_candidate.get("schema") == "work-charter-local-release-candidate/v1"
         and historical_candidate.get("product") == "work-charter"
         and historical_candidate.get("version") == "0.3.0"
-        and historical_candidate.get("public_identity") == "junwei529/work-charter"
+        and historical_candidate.get("public_identity") == "eddiez529/work-charter"
         and historical_candidate.get("candidate_state") == "PENDING_PLANNER_ACCEPTANCE"
         and historical_candidate.get("package", {}).get("file_count") == 5
         and historical_candidate.get("package", {}).get("path") == "skills/work-charter"
@@ -1045,9 +1045,9 @@ def main():
         and public_candidate.get("package", {}).get("sha256")
         == V030_PACKAGE_SHA256
         and public_candidate.get("public_repository", {}).get("full_name")
-        == "junwei529/work-charter"
+        == "eddiez529/work-charter"
         and public_candidate.get("public_repository", {}).get("url")
-        == "https://github.com/junwei529/work-charter"
+        == "https://github.com/eddiez529/work-charter"
         and public_candidate.get("public_repository", {}).get("default_branch") == "main"
         and public_candidate.get("public_repository", {}).get("visibility") == "public"
     )
@@ -1102,7 +1102,7 @@ def main():
         and public_evidence.get("public_source", {}).get("package_sha256")
         == V030_PACKAGE_SHA256
         and public_evidence.get("public_source", {}).get("repository")
-        == "junwei529/work-charter"
+        == "eddiez529/work-charter"
         and public_evidence.get("tag", {}).get("name") == "v0.3.0"
         and public_evidence.get("tag", {}).get("type") == "annotated"
         and public_evidence.get("tag", {}).get("annotation") == "Work Charter v0.3.0"
@@ -1113,14 +1113,14 @@ def main():
         and public_evidence.get("github_release", {}).get("id") == 378244052
         and public_evidence.get("github_release", {}).get("title") == "Work Charter v0.3.0"
         and public_evidence.get("github_release", {}).get("url")
-        == "https://github.com/junwei529/work-charter/releases/tag/v0.3.0"
+        == "https://github.com/eddiez529/work-charter/releases/tag/v0.3.0"
         and public_evidence.get("github_release", {}).get("draft") is False
         and public_evidence.get("github_release", {}).get("prerelease") is False
         and public_evidence.get("github_release", {}).get("body_normalized_lf_sha256")
         == "4a02c5cce79f3aaee545eca1c7f0a2330563618782a7126946dfdf786b0bb7d8"
         and public_evidence.get("persistent_lifecycle", {}).get("final_state") == "MANAGED"
         and public_evidence.get("persistent_lifecycle", {}).get("source_identity")
-        == "junwei529/work-charter"
+        == "eddiez529/work-charter"
         and public_evidence.get("persistent_lifecycle", {}).get("source_ref") == "v0.3.0"
         and public_evidence.get("persistent_lifecycle", {}).get("version") == "0.3.0"
         and public_evidence.get("persistent_lifecycle", {}).get("foreign_copy_refusal")

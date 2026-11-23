@@ -1,13 +1,10 @@
 # Work Charter Verification
 
-Installed: reviewed v0.12.0 package; file hashes match the approved manifest.
-Loaded: a fresh read-only run confirmed global guidance and both installed Skills.
-Release: [v0.12.0](https://github.com/junwei529/work-charter/releases/tag/v0.12.0).
+The preceding locally installed and fresh-read baseline was v0.12.1. See the [latest release](https://github.com/eddiez529/work-charter/releases/latest) for the public release.
 
 ## Current Candidate
 
-The installable source contains 8 files. See the
-[candidate descriptor](../../../release/v0.12.0-candidate.json) for its exact package identity.
+The [v0.13.0 source descriptor](../../../release/v0.13.0-candidate.json) identifies the eight installable files. It introduces flexible Team for new work. Source identity, individual installations and subsequent project adoption have separate evidence.
 Core semantic assertions cover only the selected safeguards and positive/negative
 action scenarios. Mechanical checks validate source binding, file inventory and
 reachable references; they do not match legacy prose.

@@ -314,8 +314,12 @@
         ],
         "host": [
           {
-            "path": "reference/codex-usage-guidance.md",
-            "heading": "2.2 Recovery Decision"
+            "heading": "2.2 Recovery Decision",
+            "path": "reference/codex-usage-guidance.md"
+          },
+          {
+            "heading": "Failures And Recovery",
+            "path": "skills/work-charter/references/coordination-and-recovery.md"
           }
         ]
       },
@@ -344,8 +348,12 @@
         ],
         "host": [
           {
-            "path": "reference/codex-usage-guidance.md",
-            "heading": "2.2 Recovery Decision"
+            "heading": "2.2 Recovery Decision",
+            "path": "reference/codex-usage-guidance.md"
+          },
+          {
+            "heading": "Failures And Recovery",
+            "path": "skills/work-charter/references/coordination-and-recovery.md"
           }
         ]
       },
@@ -374,8 +382,12 @@
         ],
         "host": [
           {
-            "path": "reference/codex-usage-guidance.md",
-            "heading": "2.2 Recovery Decision"
+            "heading": "2.2 Recovery Decision",
+            "path": "reference/codex-usage-guidance.md"
+          },
+          {
+            "heading": "Failures And Recovery",
+            "path": "skills/work-charter/references/coordination-and-recovery.md"
           }
         ]
       },
@@ -404,8 +416,12 @@
         ],
         "host": [
           {
-            "path": "reference/codex-usage-guidance.md",
-            "heading": "2.2 Recovery Decision"
+            "heading": "2.2 Recovery Decision",
+            "path": "reference/codex-usage-guidance.md"
+          },
+          {
+            "heading": "Evidence Scope And Integrity",
+            "path": "skills/work-charter/references/coordination-and-recovery.md"
           }
         ]
       },

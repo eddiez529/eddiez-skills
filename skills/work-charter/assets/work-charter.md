@@ -19,8 +19,7 @@ why it is suitable. Use short IDs and link history/full identities.>
 
 ## Responsibilities And Handoffs
 
-<Actual D, selected O or Team P/E, required independent R, assigned writers and
-integration owner. State the requested result and supported return route.>
+<For a new formal agreement use arrangement-v3. Name the Direct owner, or Team O and initial delivery owners. Record write boundaries, integration owner, required independent reviewer, reserved decisions, requested result and supported return route.>
 
 ## Authorized Progression
 

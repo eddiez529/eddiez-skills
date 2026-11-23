@@ -1,13 +1,13 @@
 # Work Charter
 
-**v0.12.0** 精简当前入口和按需阅读的说明，按实际影响推进与审查。
+**v0.13.0。** 新任务按实际职责选 Direct 或灵活 Team。
 
 [English](README.md)
 
-**[最新发布](https://github.com/junwei529/work-charter/releases/latest)**
+**[最新发布](https://github.com/eddiez529/work-charter/releases/latest)**
 · [当前状态](docs/skills/work-charter/STATE.md#current-candidate) · [验证范围](docs/skills/work-charter/VERIFICATION.md#current-candidate)
 
-普通Direct由一位D负责目标澄清、方案、实现、验证、修复和交付；需要目标协调时加O，有明确收益才拆P/E。用户授权目标与范围，未明确固定的普通方法可在真实权限、效果、成本和验收底线内调整。内部步骤和版本变化不自动新增审批。
+一位负责人从头交付用 Direct。另设 O 协调一位或多位交付负责人用 Team。开始时记录各线职责和集成人，按需要增减工作线。既有授权、写面与用户保留验收适用。
 
 无需本人的全局规则、个人模型文件或指定Thread API。模型策略仅在用户、合同或明确宿主政策选择时启用；未选时使用合法宿主设置，已选择但缺失/无效不能静默回退。旧合同已选策略、完整对象及冻结组合保留。
 
@@ -16,7 +16,7 @@
 使用示例：`用 $work-charter 继续已有授权目标，核对当前状态，按最简充分路径推进；只有真正未决的权限或范围变化才问我。`
 
 当前源码增加了可选的项目知识协作：[源码状态](docs/skills/work-charter/STATE.md#current-candidate)。
-D/E 负责执行经验闭环，P/O 沿既有职责处理合同或跨工作线事项，R 独立检查相关影响。
+执行负责人落实本线的经验与修复，O 处理跨线取舍，R 独立检查相关影响。
 需要且可用时配合 Project Docs，两者都可单独使用。新增、实质修改或废止项目规则须用户确认，
 一般文档维护不增加逐项审批。
 
@@ -224,8 +224,7 @@ v0.5.0 stable loaded-copy、role-delivery adherence、跨 provider 执行、cros
 [包内 YAML](skills/work-charter/assets/role-models.default.yaml)是完整默认值的唯一 owner。
 Schema v2 使用通用 `roles`、按 direct/team/phased 的 `arrangement_overrides`，
 以及只服务旧合同的可选 `legacy_level_overrides`。配置按实际职责选择，
-不为所有功能模块组合建立模型矩阵。Skill 版本、`contract_format: arrangement-v2`（兼容旧 arrangement-v1）、
-模型 schema 和已冻结的投递组合分别记录。
+正式新合同使用 `arrangement-v3`。合同格式、模型配置 schema 和已冻结的投递组合分别记录。
 
 沿用合同指定的 exact 文件，否则读取既有 `~/.config/work-charter/role-models.yaml`，
 都没有则使用包默认；不必创建个人文件来复制默认值。每个对象完整包含
@@ -235,8 +234,7 @@ provider/model 和可选 parameters，省略 parameters 就是不传参数。
 用户通用对象仍优先于包内专用对象；主任务最终缺省可保持宿主选择，
 不能借用 P/E 的配置。
 
-v1 继续可读。新 Team/Phased 可解释旧 l3/l4；新 Direct 只有当 l0/l1/l2
-有效候选完整相等或全都缺省时才可无歧义继续。不同对象或有值/缺省混合
+v1 继续可读。新 Team 的 O 与规划审查沿 L4；Direct 或 Team 内的交付与交付审查比较 L0/L1/L2。有效候选完整相等或全缺省时才能按既有规则继续。不同对象或有值与缺省混合
 需要明确决定，不能用包默认掩盖。另行获准转换文件时，完整保留每个旧
 level 对象，并对有歧义的新 Direct 默认作选择。
 
@@ -249,7 +247,7 @@ level 对象，并对有歧义的新 Direct 默认作选择。
 
 首个独立版本为 `v0.3.0`。其历史本地候选由
 [`release/v0.3.0-candidate.json`](release/v0.3.0-candidate.json) 描述，公开身份为
-`junwei529/work-charter`。Exact candidate C 已获验收，并由
+`eddiez529/work-charter`。Exact candidate C 已获验收，并由
 [`release/v0.3.0-local-release-receipt.json`](release/v0.3.0-local-release-receipt.json)
 绑定，因此 `LOCAL_RELEASE_READY` 为 `VERIFIED`。不可变公开提交
 `b655c1aa42acc8c68b70e87c4c228445c5182d8b`、annotated tag `v0.3.0` 与公开
@@ -303,7 +301,7 @@ tree/digest 绑定和历史描述文件身份（包括 v0.7.1）；静态文案�
 
 ## 未来 immutable-source 生命周期
 
-将 `junwei529/work-charter` 的 exact immutable checkout 作为 `--source`，并明确给出
+将 `eddiez529/work-charter` 的 exact immutable checkout 作为 `--source`，并明确给出
 destination。未添加 `--apply` 时，以下命令只输出 dry-run plan：
 
 ```powershell

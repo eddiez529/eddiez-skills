@@ -13,8 +13,8 @@
   "public_release_state": "PENDING_HUMAN_APPROVAL",
   "public_repository": {
     "default_branch": "main",
-    "full_name": "junwei529/work-charter",
-    "url": "https://github.com/junwei529/work-charter",
+    "full_name": "eddiez529/work-charter",
+    "url": "https://github.com/eddiez529/work-charter",
     "visibility": "public"
   },
   "release_notes": "CHANGELOG.md",

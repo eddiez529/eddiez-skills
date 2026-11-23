@@ -1,6 +1,6 @@
 # Phased Goal Coordination And Workstream Delivery
 
-Read this branch for selected Phased or Team work.
+Use this branch for recorded arrangement-v2 or earlier agreements. New Direct and flexible Team work uses [the current arrangement](../SKILL.md#least-sufficient-work-arrangement).
 The shared [Skill protections](../SKILL.md#shared-protections-and-method-autonomy)
 and [coordination](coordination-and-recovery.md) own the common contract.
 

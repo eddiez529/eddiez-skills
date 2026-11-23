@@ -46,82 +46,80 @@
     {
       "destination": "CHANGELOG.md",
       "kind": "repository-native",
-      "note": "Work Charter current source candidate documentation through v0.12.0; historical evidence remains separately identified",
-      "target_sha256": "b2d5dbb4424f3b98d63eacb240a9c71bcdf443156de244ecf230029c50c0cec7"
+      "note": "Local v0.13.0 source, documentation or evidence binding. Historical inputs retained.",
+      "target_sha256": "9db52c2cd934a392908cfa4c75d9e149c36639dcbb8ae44b2dccfe6bb9387647"
     },
     {
       "destination": "LICENSE",
-      "kind": "exact-git-blob",
-      "source_blob": "8dcfbf5c796ecf4dddf5dff2a1ce9fb891966414",
-      "source_path": "LICENSE",
-      "source_sha256": "42a9bc89d4a9211a97ed82563b70a6a0b6160d7d709b0f83f0a659c9c570a647",
-      "target_sha256": "42a9bc89d4a9211a97ed82563b70a6a0b6160d7d709b0f83f0a659c9c570a647"
+      "kind": "repository-native",
+      "target_sha256": "f1793a6ca42dfb611dd204fbc06f3c064bc028f748b9374439e865c5c7e8e5e6",
+      "note": "Public identity rename; original attribution and license retained in public history"
     },
     {
       "destination": "PROVENANCE.md",
       "kind": "repository-native",
-      "note": "Work Charter current source candidate documentation through v0.12.0; historical evidence remains separately identified",
-      "target_sha256": "092e41daf0a892c6cab6d6feb7572fbc5e05800a13a84f809a6212e6de063374"
+      "note": "Local v0.13.0 source, documentation or evidence binding. Historical inputs retained.",
+      "target_sha256": "fd6f9691bb60faccb7f4cb5e1baa6809b4223a72bf26e59db2b894cdcffa18d0"
     },
     {
       "destination": "README.md",
       "kind": "repository-native",
-      "note": "Work Charter current source candidate documentation through v0.12.0; historical evidence remains separately identified",
-      "target_sha256": "114156fe19c73f90eea0d5fb2e10d146daabf82db82729957ed57ad9669456a5"
+      "note": "Local v0.13.0 source, documentation or evidence binding. Historical inputs retained.",
+      "target_sha256": "0e8765dff78e7f36f7ec8b7d003d87a2077de93050c1157366ea56dce856fd0f"
     },
     {
       "destination": "README.zh-CN.md",
       "kind": "repository-native",
-      "note": "Work Charter current source candidate documentation through v0.12.0; historical evidence remains separately identified",
-      "target_sha256": "c924854819e9a605076656baa18eab85a317a6a87c895532af03d2d51fd74c78"
+      "note": "Local v0.13.0 source, documentation or evidence binding. Historical inputs retained.",
+      "target_sha256": "0f6ed325e2e068df5b011027fc23e0377862fcc90003b3b52660fd9981ae3f4d"
     },
     {
       "destination": "archive/source-check-v0.11.1.py.txt",
       "kind": "repository-native",
       "note": "Current source candidate: compact rules, core semantic assessment or retained source evidence",
-      "target_sha256": "d56e1bc73be5ef4ddaf071c697fc1af6088006c93523f1007376eae2dd8f25cd"
+      "target_sha256": "983a2831299098364cc55f9791cee251d1ecbc43c03cc8266db64cc4ae311930"
     },
     {
       "destination": "docs/skills/work-charter/DESIGN.md",
       "kind": "repository-native",
-      "note": "Work Charter current source candidate documentation through v0.12.0; historical evidence remains separately identified",
-      "target_sha256": "b5d9d08acbeedfb0d5475d79374cd03e878fbfb63abe0c1d5cd7f6a6ef21b836"
+      "note": "Local v0.13.0 source, documentation or evidence binding. Historical inputs retained.",
+      "target_sha256": "69bca5da63f22aaddd3bcd8e854cf631d74e52d9b6e3c217bc4737e5e9e0c025"
     },
     {
       "destination": "docs/skills/work-charter/README.md",
       "kind": "repository-native",
-      "note": "Work Charter current source candidate documentation through v0.12.0; historical evidence remains separately identified",
-      "target_sha256": "c8c278c19ec5f72cca50c63377adf80ff8ae0fbb67f6b85d95d0e32b48134f7c"
+      "note": "Local v0.13.0 source, documentation or evidence binding. Historical inputs retained.",
+      "target_sha256": "e7359b097bf4940502a0688107f6bf740d7e1911e7c733144edcfc2d7d9f4ab2"
     },
     {
       "destination": "docs/skills/work-charter/README.zh-CN.md",
       "kind": "repository-native",
-      "note": "Work Charter current source candidate documentation through v0.12.0; historical evidence remains separately identified",
-      "target_sha256": "6901766f0e11e13084d09b57f8b4449de2207a3623d682c19f045118a492e858"
+      "note": "Local v0.13.0 source, documentation or evidence binding. Historical inputs retained.",
+      "target_sha256": "aa8576184fc7741c5008eb283279e94823fa15974faabc8b3ceef09829587a06"
     },
     {
       "destination": "docs/skills/work-charter/STATE.history-through-v0111.md",
       "kind": "repository-native",
       "note": "Current source candidate: compact rules, core semantic assessment or retained source evidence",
-      "target_sha256": "7e7eee9959e2f31e63ee64ce8532a6bd245ed702b0610eaeeb366ad84a1456fe"
+      "target_sha256": "21f4dd7a43ed8581d24500ae3ee380c48887632e7981b42975aa4231cd41cf21"
     },
     {
       "destination": "docs/skills/work-charter/STATE.md",
       "kind": "repository-native",
-      "note": "Work Charter current source candidate documentation through v0.12.0; historical evidence remains separately identified",
-      "target_sha256": "6ce365528ca0c98250ef9782684aa8504e777f5794af1f940f0014c0be196ded"
+      "note": "Local v0.13.0 source, documentation or evidence binding. Historical inputs retained.",
+      "target_sha256": "c1369420f58480ea7b8bc8311b8e57e80039cd2d1bc2d906ea9510e9b195ac93"
     },
     {
       "destination": "docs/skills/work-charter/VERIFICATION.history-through-v0111.md",
       "kind": "repository-native",
       "note": "Current source candidate: compact rules, core semantic assessment or retained source evidence",
-      "target_sha256": "08717cbcf493e4d90a8bc10875dbde562571607fc6a3b8c4d82e193e2504a69e"
+      "target_sha256": "4f17d0a45001bb912656ec95c0088ea0b928cb3262fe14201d39d3600a2329bc"
     },
     {
       "destination": "docs/skills/work-charter/VERIFICATION.md",
       "kind": "repository-native",
-      "note": "Work Charter current source candidate documentation through v0.12.0; historical evidence remains separately identified",
-      "target_sha256": "0208a1682eb93309c1af98dd31f6efd6a702249e018634c3d1983e05a14dede1"
+      "note": "Local v0.13.0 source, documentation or evidence binding. Historical inputs retained.",
+      "target_sha256": "dc7885d4c156974f085c5f5519f5542f36ffa585cbbf9a245024be36716d4732"
     },
     {
       "destination": "evals/README.md",
@@ -201,13 +199,13 @@
       "destination": "evals/core-protections/spec.json",
       "kind": "repository-native",
       "note": "Current source candidate: compact rules, core semantic assessment or retained source evidence",
-      "target_sha256": "83d968bfeed7568bcd2772987d2eb147a0ae5de5730fe18fb9baef249b471e21"
+      "target_sha256": "b4bf42d8339a0a01dc173c96e1354caae861887dc253da065332a6f258aa6db4"
     },
     {
       "destination": "evals/core-protections/witness-charter.json",
       "kind": "repository-native",
-      "note": "Current source candidate: compact rules, core semantic assessment or retained source evidence",
-      "target_sha256": "f5a573f56a77427a55bda79e25b930e3a548e80139788359dfc2e09d69f07742"
+      "note": "Local v0.13.0 source, documentation or evidence binding. Historical inputs retained.",
+      "target_sha256": "4ef751c564b04272eebd06bae5687e79258e5492389ada2526e255487c2c3e28"
     },
     {
       "destination": "evals/fixtures/cold-resume/AGENTS.md",
@@ -588,68 +586,80 @@
     {
       "destination": "release/current.json",
       "kind": "repository-native",
-      "note": "Current source candidate: compact rules, core semantic assessment or retained source evidence",
-      "target_sha256": "57d0871cf63509fc7b24c1ed7e22419510153a6a02749d9c264203a151ada259"
+      "note": "Local v0.13.0 source, documentation or evidence binding. Historical inputs retained.",
+      "target_sha256": "888191be641cf64b01e94410a25f88cd95b3e85858c6aaa120021f07f81e708a"
     },
     {
       "destination": "release/historical-files.json",
       "kind": "repository-native",
-      "note": "Current source candidate: compact rules, core semantic assessment or retained source evidence",
-      "target_sha256": "4238f3d942440d8958043c97e1b34ab6ae1aa6e557943a098973e84f31f46eb8"
+      "note": "Local v0.13.0 source, documentation or evidence binding. Historical inputs retained.",
+      "target_sha256": "d20307165f69e6681342eef5e5200ca3ffe2825c7b54dca2b1022d853f5f0af2"
     },
     {
       "destination": "release/v0.10.0-candidate.json",
       "kind": "repository-native",
       "note": "Work Charter v0.10.0 immutable pre-effect source candidate",
-      "target_sha256": "21837753850ddfa018cb0ee202d873f6f8680d6a8de54cbba216b8f21985c474"
+      "target_sha256": "ef03266afc74ac2d3f80d74323d17968909e454d5e56ee9b2312c840fa305ded"
     },
     {
       "destination": "release/v0.10.1-candidate.json",
       "kind": "repository-native",
       "note": "Work Charter v0.10.1 immutable pre-effect naming candidate",
-      "target_sha256": "a35f7c53cb5aab4744b1674a8627c4b55b9c2add50ccceff8ad4a241186d3b36"
+      "target_sha256": "bc5e9b02c7c0a77792f487e25ea22496885508ee6b6f42ee4db36cca2a7e9e26"
     },
     {
       "destination": "release/v0.10.2-candidate.json",
       "kind": "repository-native",
       "note": "Work Charter v0.10.2 pre-effect source candidate",
-      "target_sha256": "a5e56485cbbd35988b283ab1c0d4792b3a66adc7d8a01514cd8fc82ce72f4d23"
+      "target_sha256": "d35795f354964b6bbe50eb02936fe7d0caef8f6dc36bbf980e1c5c98a2e27b1b"
     },
     {
       "destination": "release/v0.10.3-candidate.json",
       "kind": "repository-native",
       "note": "Work Charter v0.10.3 pre-effect local rule revision",
-      "target_sha256": "26765de6623a6efb6d6d5d105a5a62c2f2d35796f2e7ee4488c04020fee6fe18"
+      "target_sha256": "3e1a3ecfd79f9b687b34f1f55ad1168ec11c884ab9fa5df1e5e80c1202201530"
     },
     {
       "destination": "release/v0.10.4-candidate.json",
       "kind": "repository-native",
       "note": "Work Charter v0.10.4 pre-effect local governance consolidation",
-      "target_sha256": "92cfd26f75cebd02a3c7c30a6043aed50c2ea0f1d2dffd52e99d755f3f1ac8c4"
+      "target_sha256": "4af0eb1ca89f7dd1b79307ca72146b35bea5949733ae83fb1f8efb7fe9b82d8b"
     },
     {
       "destination": "release/v0.11.0-candidate.json",
       "kind": "repository-native",
       "note": "v0.11.0 immutable pre-effect candidate",
-      "target_sha256": "a8a1271c268becfe67fb49f892b9ce0b2efb88bca924679b4a4d3ae4f3a800b3"
+      "target_sha256": "a6b2f8a594507defd6b83a89c5e8965b8ad3f92c3459a336eb7a2af7e8078edd"
     },
     {
       "destination": "release/v0.11.1-candidate.json",
       "kind": "repository-native",
       "note": "Current project-knowledge cooperation candidate; retains the immutable v0.11.0 descriptor",
-      "target_sha256": "4295b07c1ccd71833d94846929086e47b1086310114ec7c163f60ab367c19bff"
+      "target_sha256": "0e531f2164d42c91c67dbc61a0017427a422181b3f63f7fc3fdf67f284417439"
     },
     {
       "destination": "release/v0.12.0-candidate.json",
       "kind": "repository-native",
       "note": "Current source candidate: compact rules, core semantic assessment or retained source evidence",
-      "target_sha256": "a636fb5e2407a07252da2f8e53f2c80db77b42a153014fda2794509e15b7c2d1"
+      "target_sha256": "290fdd51e641fb42f8783834b0bae9c27d2c4252795e075895a34493c72db93a"
+    },
+    {
+      "destination": "release/v0.12.1-candidate.json",
+      "kind": "repository-native",
+      "note": "Reviewed work-selection candidate with verified local installation and loading; publication not performed",
+      "target_sha256": "6f10b7df7833c40b6473106495df61ac400bbf86d7aa0b813874dcd1941af7de"
+    },
+    {
+      "destination": "release/v0.13.0-candidate.json",
+      "kind": "repository-native",
+      "note": "Local v0.13.0 Work Charter candidate descriptor",
+      "target_sha256": "5ad1c9a7c58fe971a0f6241cb65b0a75e5e0e1a0a24aed36e632d4280eeed382"
     },
     {
       "destination": "release/v0.3.0-candidate.json",
       "kind": "repository-native",
       "note": "Independent local release candidate descriptor",
-      "target_sha256": "dea0efa49065aed580e82b88822ac119fe29afeefd4b8398c97649c981a4a8c7"
+      "target_sha256": "a84ab2cd61051ba7330577e898914ceeb3c875039f49c8b65277ed26caed9e02"
     },
     {
       "destination": "release/v0.3.0-local-release-receipt.json",
@@ -661,19 +671,19 @@
       "destination": "release/v0.3.0-public-release-candidate.json",
       "kind": "repository-native",
       "note": "Non-circular immutable public-source candidate and human Release gate",
-      "target_sha256": "84ea02dbeeed486065bfc1e5764d3f51392c7fe2fd54bb7e64381c72a7187acb"
+      "target_sha256": "853a8eb6ec4065f670bbe4f7a6cdd6d68ef527b1275b2608fc167e87d72a6e58"
     },
     {
       "destination": "release/v0.3.0-public-release-evidence.json",
       "kind": "repository-native",
       "note": "Post-release public-object, lifecycle, and installed-copy evidence subject",
-      "target_sha256": "3b6387e7bcf5f9d39750d4a6b6c86eacfb7a6031bf1117ec870e6dd2c87ee31c"
+      "target_sha256": "918644869fc4b0b1a7cdfac4f0723c181d10c2f172ff77a2d04998b9fde1ba57"
     },
     {
       "destination": "release/v0.4.0-candidate.json",
       "kind": "repository-native",
       "note": "Work Charter v0.4.0 candidate descriptor",
-      "target_sha256": "9f7443ab21ae9b4b7c1e5e31f331e3a667cbe333a49472d8adafd0fdef1b8693"
+      "target_sha256": "1f2f196911ad2eb1a26726b230e39eb6e0817a50bf15d509564e63ee9fd9f535"
     },
     {
       "destination": "release/v0.4.0-local-release-receipt.json",
@@ -685,13 +695,13 @@
       "destination": "release/v0.4.1-candidate.json",
       "kind": "repository-native",
       "note": "Work Charter v0.4.1 pending source candidate descriptor",
-      "target_sha256": "1c508cbcb80e09345f55a0a7d5ef8c72301c67f9ee71492bc74faa20907cd10d"
+      "target_sha256": "9c2d5d824812b43a4940faba10a6741c3f561f508c78666ff18f89bec3169989"
     },
     {
       "destination": "release/v0.5.0-candidate.json",
       "kind": "repository-native",
       "note": "Work Charter v0.5.0 pending source candidate descriptor",
-      "target_sha256": "ab91fa3f8dea0deeaa0fea94d7f74dc20fd43a7983dac855351097e955ed547e"
+      "target_sha256": "104aabda674d621abdd86560515b3ce53a31c8e798ec3462dfa5ba3f4916a55b"
     },
     {
       "destination": "release/v0.5.0-local-release-receipt.json",
@@ -703,115 +713,115 @@
       "destination": "release/v0.6.0-candidate.json",
       "kind": "repository-native",
       "note": "Work Charter v0.6.0 pending source candidate descriptor",
-      "target_sha256": "5890f3e7c73ed1d4046269a03b1385097a0596cca804a57e49a838d588aa96ff"
+      "target_sha256": "06ec74c2661a45e0a56fc9d7c1093618be1bf027200ba8fb0c7227051d2690e0"
     },
     {
       "destination": "release/v0.6.1-candidate.json",
       "kind": "repository-native",
       "note": "Work Charter v0.6.1 pending source candidate descriptor",
-      "target_sha256": "e03b2a6781b0b156679568e08b9df114770de1ebec904f2bdf126491bf18ed1a"
+      "target_sha256": "f05d558a336af5380eb0c90ca0bc2eb83483fa6f7415d2cc7e33b0e2ba76ac56"
     },
     {
       "destination": "release/v0.6.2-candidate.json",
       "kind": "repository-native",
       "note": "Work Charter v0.6.2 pending source candidate descriptor",
-      "target_sha256": "9a379f98e384eb08b040bf776cd2cddc115dd27c124cd311e90a1d79466b6981"
+      "target_sha256": "3b6b7117f1f2021448c2e8a6124e942af27c1a24e4d41733e5fbbb30feed83e0"
     },
     {
       "destination": "release/v0.6.3-candidate.json",
       "kind": "repository-native",
       "note": "Work Charter v0.6.3 pending source candidate descriptor",
-      "target_sha256": "ee7cbe69cb7614f15c2611306c86539120b023b93d4f120de0f29d8c61737767"
+      "target_sha256": "91847049cbc6c888d42027047a2829ba0e2a8b2d98e59534286847c65e482ca5"
     },
     {
       "destination": "release/v0.6.4-candidate.json",
       "kind": "repository-native",
       "note": "Work Charter v0.6.4 local source candidate",
-      "target_sha256": "fd561fd8b90441cb5bba8ee6f791d79b043cfee26d34e48e0152439642c7f27a"
+      "target_sha256": "2a5280c3f6d465e0f11a4181cd350a462fa332b1a3864594466d40652edcfa03"
     },
     {
       "destination": "release/v0.6.5-candidate.json",
       "kind": "repository-native",
       "note": "Work Charter v0.6.5 local source candidate",
-      "target_sha256": "64596e7ae47ed9abcd4fe90b9fbfe042d6351ab0f57f0627edb45a9f6e7cb236"
+      "target_sha256": "de563eac0ed39973070bd0fe9050283ee6367a46adb35ee6dd5b8d2d46118f0f"
     },
     {
       "destination": "release/v0.6.6-candidate.json",
       "kind": "repository-native",
       "note": "User-confirmed v0.6.6 handoff source candidate",
-      "target_sha256": "d61c43225dc919486ff78d0edc8d85d3a45b04eceeb9e1fa5ce815983ae85660"
+      "target_sha256": "d811199da18a6c2defde59a90dbcd0662f4ae26bdb83811409df36c518c303ec"
     },
     {
       "destination": "release/v0.6.7-candidate.json",
       "kind": "repository-native",
       "note": "User-confirmed v0.6.7 evidence-scope source candidate",
-      "target_sha256": "1a8fb41f176038412b08aa57cac9b9e0f5bfcc0c5f122e0f78090e8a3695dbca"
+      "target_sha256": "8414d7561d90d6af7ca7ffe6149bada75f6760114189736ac1dbd6e09f19e8c3"
     },
     {
       "destination": "release/v0.6.8-candidate.json",
       "kind": "repository-native",
       "note": "Work Charter v0.6.8 Sol compatibility-default candidate",
-      "target_sha256": "5477e80a235e77b09ca8afb93ff3dbe5bb880c17ca2786474f4e780d8ab1130d"
+      "target_sha256": "77309e965a9a8c7de0ea383ec526efda9b835bd291b2034ea1ab5a0030b1c07f"
     },
     {
       "destination": "release/v0.7.0-candidate.json",
       "kind": "repository-native",
       "note": "Immutable pre-review snapshot of the v0.7.0 delegation candidate",
-      "target_sha256": "656f021a2af4b8af6683a32b60a9c6e08fa8f1e7bd44611ad7f23cc33ed235b7"
+      "target_sha256": "762420cfb88a61efbe47f2fc7df6d297b5f62d4c51781e2086f4dae56f12672b"
     },
     {
       "destination": "release/v0.7.1-candidate.json",
       "kind": "repository-native",
       "note": "Work Charter v0.7.1 local source candidate",
-      "target_sha256": "01215b53f9c8dc93460d63abb0cefdacc4ac77ba96c500a0078215f1804f62dc"
+      "target_sha256": "c647c7f04fc166827afef9bfb538d5f9a4f01c69d017cd3e3dc71836d0b40d40"
     },
     {
       "destination": "release/v0.8.0-candidate.json",
       "kind": "repository-native",
       "note": "Work Charter v0.8.0 pre-review source candidate",
-      "target_sha256": "5e4962e9b8333e60b4e45c96f0c3ed96a3c06e5fd7de202ba95c2c7d2f3d07c0"
+      "target_sha256": "25cfff2f8d4a98d81a07c8559f20c038f990b8f1da3bf138c18c8ee8c5330597"
     },
     {
       "destination": "release/v0.9.0-candidate.json",
       "kind": "repository-native",
       "note": "Work Charter v0.9.0 local candidate; independent arrangement contracts and model schema v2",
-      "target_sha256": "dba414a1b9af043656ef390a1e62973e2b02fdb7788b48a47c9a2bcea42a5249"
+      "target_sha256": "085fd67736e45d6f69d1b31a1616e5a7d723c064bdff62a3fe3e1a05f5c4fc2b"
     },
     {
       "destination": "release/v0.9.1-candidate.json",
       "kind": "repository-native",
       "note": "Work Charter v0.9.1 local source candidate; not installation or publication evidence",
-      "target_sha256": "630dc93a4fa8a52223dbedff469bd26f60a7a6d9c37e6b18a9dd40c463660f68"
+      "target_sha256": "af144ca90955933c1e441f50e13152ba64b11624378770a008c796a040058039"
     },
     {
       "destination": "release/v0.9.2-candidate.json",
       "kind": "repository-native",
       "note": "Immutable pre-review v0.9.2 local candidate; later delivery state is separate",
-      "target_sha256": "2a240398d15de81f0528b8d2edf0963a3db1af1c21c50aebd1ddd65b898d1792"
+      "target_sha256": "182417913081d3768fc7f332f0ed5a15b23a67b3100f377aa59bd03a2c80f21b"
     },
     {
       "destination": "release/v0.9.3-candidate.json",
       "kind": "repository-native",
       "note": "Work Charter v0.9.3 GPT-6.1 Sol successor identity",
-      "target_sha256": "6c54e443cb3caeb79cd7518eb5155b392cb56f180e1c30d2d61adf4892852d34"
+      "target_sha256": "f72a8fc5d6eeb2ed8a6381b07420b1dad5447600bf7940a27705f71855ce67a6"
     },
     {
       "destination": "release/v0.9.4-candidate.json",
       "kind": "repository-native",
       "note": "Work Charter v0.9.4 user-decision successor identity",
-      "target_sha256": "115e23a49013b118585963bf5cf2d866db86e501e4ada1e37e13ec1bc8b28b36"
+      "target_sha256": "f6a2d598bce759aeff6bbe027784d7922853bf7e1bce79fbea317c7e52590580"
     },
     {
       "destination": "release/v0.9.5-candidate.json",
       "kind": "repository-native",
       "note": "Work Charter v0.9.5 outcome-first successor identity",
-      "target_sha256": "d09cf7bcd47ece3674f17e673aeddff718b7a30cf8f9c86bed9f5c71f05edb8a"
+      "target_sha256": "a84d7dc4f269369ad9adac1a6efb38998e5f4bf15e01a21e7c21817a6c5271bf"
     },
     {
       "destination": "release/v0.9.6-candidate.json",
       "kind": "repository-native",
       "note": "Work Charter v0.9.6 unpublished candidate identity",
-      "target_sha256": "f947a3a8fc930c948a919b21e5c1d26e5c32f2dc9d1b91b2fbdc26b3be22ed94"
+      "target_sha256": "734c55f46b07a4eb9a5960ac2a273b75ba2fa7aca8eba5329435e80267d3e35b"
     },
     {
       "destination": "scripts/check_repository.py",
@@ -829,8 +839,8 @@
           "source_path": "evals/check-fixtures.ps1"
         }
       ],
-      "target_normalized_sha256": "67b5f8dd661eadd47ae61b299107625866ac150901bdc9648bc23b1e2c9fad8d",
-      "target_sha256": "67b5f8dd661eadd47ae61b299107625866ac150901bdc9648bc23b1e2c9fad8d",
+      "target_normalized_sha256": "717ed580e7c9dd1aceccc0fd2b551c1803a5a65e0328bd9231c10b81087ad069",
+      "target_sha256": "717ed580e7c9dd1aceccc0fd2b551c1803a5a65e0328bd9231c10b81087ad069",
       "transform": "UTF-8 without BOM, LF newlines, standalone ownership and links; product package behavior unchanged"
     },
     {
@@ -843,19 +853,19 @@
       "destination": "scripts/manage_install.py",
       "kind": "repository-native",
       "note": "Origin-aware product-specific install lifecycle tool",
-      "target_sha256": "6cff863773d8f03bf42394dc59fcba8ac1493c53a79b899892a00b46d9dd7a16"
+      "target_sha256": "fca4e1fb40403ade2d5d191c19291a84e1242683715dc728664f3c2afd276e2d"
     },
     {
       "destination": "scripts/test_core_contract.py",
       "kind": "repository-native",
       "note": "Current source candidate: compact rules, core semantic assessment or retained source evidence",
-      "target_sha256": "7c322a7eadab462ec009d39e25e5d7578a50497b50364dcc5d4b21db3e87da50"
+      "target_sha256": "534dad3987b2049c0f2dc1966108922210f0a7a4d6b8619fb3e14f1beace843c"
     },
     {
       "destination": "skills/work-charter/SKILL.md",
       "kind": "repository-native",
-      "note": "Work Charter v0.6.2 minimal guardrail necessity and auxiliary cost guidance",
-      "target_sha256": "d0f7ecb88de83df8f2a7fae669399f9f268bef703834326e2f630574e93e1ce7"
+      "note": "Local v0.13.0 source, documentation or evidence binding. Historical inputs retained.",
+      "target_sha256": "6710e0207114a97eb7b9b2ab84a7ddbcd282e3824368b7acab35e9c3fc871703"
     },
     {
       "destination": "skills/work-charter/agents/openai.yaml",
@@ -881,32 +891,32 @@
     {
       "destination": "skills/work-charter/assets/work-charter.md",
       "kind": "repository-native",
-      "note": "Work Charter v0.6.2 minimal guardrail necessity and auxiliary cost guidance",
-      "target_sha256": "bd459b71ada731afa808870489e7e30de4f32fcc52de31430d88300b6aa12ad1"
+      "note": "Local v0.13.0 source, documentation or evidence binding. Historical inputs retained.",
+      "target_sha256": "9c7cb66ca958f717ed1872254531ee378bb0e285eb590d7c67bde8a94c3fe8bf"
     },
     {
       "destination": "skills/work-charter/references/coordination-and-recovery.md",
       "kind": "repository-native",
-      "note": "Work Charter v0.6.2 minimal guardrail necessity and auxiliary cost guidance",
-      "target_sha256": "9c60abd1d55ff2f155a444ca80b659abb4406fcdb7f62837aa7c2a2cd39fe9e2"
+      "note": "Local v0.13.0 source, documentation or evidence binding. Historical inputs retained.",
+      "target_sha256": "0026af001d73f2f66a60ff83deb7d079a425a99d08aed26af077e1c323e8fd11"
     },
     {
       "destination": "skills/work-charter/references/legacy-agreements.md",
       "kind": "repository-native",
-      "note": "Current source candidate: compact rules, core semantic assessment or retained source evidence",
-      "target_sha256": "e6474873184d9f6a9538835dc1305725611eab2ec56657cec03ffe62901025b6"
+      "note": "Local v0.13.0 source, documentation or evidence binding. Historical inputs retained.",
+      "target_sha256": "d021fa0c7dfeff522cfab22c9c5891816526fddbeef17fe1c6d4dd103491bc3a"
     },
     {
       "destination": "skills/work-charter/references/role-model-configuration.md",
       "kind": "repository-native",
-      "note": "Current source candidate: compact rules, core semantic assessment or retained source evidence",
-      "target_sha256": "6f8f1644fa8b5d1e02ba6ab4d94361fa2d34d40d895993110ea38124ec272249"
+      "note": "Local v0.13.0 source, documentation or evidence binding. Historical inputs retained.",
+      "target_sha256": "0c8fa0271c44ae5dfc97d3912d7bb716b3130a45ff6178b5c239dd9a8aa14243"
     },
     {
       "destination": "skills/work-charter/references/standard-ope.md",
       "kind": "repository-native",
-      "note": "Conditional Team and Phased responsibility contract, revised for the v0.12.0 source candidate",
-      "target_sha256": "58c88029a5561bd82821db407fe58d4b4261f2c551e9ed1e7efa7c1a0e3725c1"
+      "note": "Local v0.13.0 source, documentation or evidence binding. Historical inputs retained.",
+      "target_sha256": "b46a56b0351fa7f7c76d93bad19adbd67a8c9bd4572ce727f6e2fa5e7edf8e31"
     }
   ],
   "manifest_provenance": [

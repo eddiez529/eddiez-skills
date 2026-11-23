@@ -8,7 +8,7 @@ remain the owners of authority and effects.
 
 L0 denotes no adopted Charter; L1 current-task Direct; L2 durable Direct;
 L3 Team; L4 split Phased. Use these only to interpret the old agreement and
-its selected model policy. New arrangements use Direct/Team/Phased.
+its selected model policy. New work uses [Direct or a flexible Team](../SKILL.md#least-sufficient-work-arrangement).
 
 An old split Phased chain is O → Phase mandate → P → execution definition → E,
 with independent R. O owns project direction and phase acceptance; P owns the

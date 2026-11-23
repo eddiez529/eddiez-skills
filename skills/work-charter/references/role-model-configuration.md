@@ -15,7 +15,18 @@ A selected missing or unreadable file stops that delivery. Validate the entire
 selected file, including unused entries, before using it; validate package defaults
 when consulted. Load configuration as data.
 
-For arrangement-v2, select by actual responsibility:
+Determine the agreement semantics before choosing a role selector. For a new arrangement-v3 using the existing configuration schema:
+
+| Actual responsibility | Existing selector |
+|---|---|
+| Direct owner or any Team delivery owner, including Data or Support | `direct.primary` |
+| Independent review of a delivery owner's product | `direct.reviewer` |
+| Team O | `phased.orchestrator` |
+| Independent review of O's planning product | `phased.reviewer` |
+
+Use the existing lookup order and complete-object rules. For schema v1 use the Direct L0/L1/L2 agreement test for delivery and delivery review, and the existing L4 mapping for O and planning review. A thread's display name does not choose a model or confer authority. Contract format and model configuration schema are separate. Preserve frozen selections.
+
+For a recorded arrangement-v2, select by actual responsibility:
 
 | Responsibility | Selector |
 |---|---|
@@ -74,9 +85,8 @@ Both v1 level_overrides and v2 legacy_level_overrides use this matrix:
 
 For a schema v1 old contract, use its exact level object then its general role
 in each source. For a schema v2 old contract, use the level, arrangement, general
-order in Source Priority And Lookup above. With a v1 source, a new Team selector
-uses l3; O/O-product R and arrangement-v1 Phased P/E/R use l4.
-For a new Direct selector, compare effective l0/l1/l2 objects in that source:
+order in Source Priority And Lookup above. With a v1 source, the recorded v2 Team's P/E/R use l3. O and O-product R use l4. Arrangement-v1 Phased P/E/R retain l4.
+For each v3 delivery or delivery-review selector, including one within a Team, compare effective l0/l1/l2 objects in that source:
 level override, else general role, else missing. Continue only when all three are
 structurally equal in provider/model/parameters or all missing. All missing moves
 to the next source. A difference or present/missing mix needs one consolidated

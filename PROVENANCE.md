@@ -1,8 +1,11 @@
 # Provenance And Transformation Boundary
 
-## v0.12.0 source candidate
+## v0.13.0 source candidate
 
-The candidate and its file inventory are bound by release/current.json and the source map. New rule text, conditional references and core-assessment tooling are repository-native revisions. Earlier release artifacts are pinned by release/historical-files.json. The candidate descriptor records the local qualification checkpoint. [State](docs/skills/work-charter/STATE.md#current-candidate) points to the public release record.
+This local successor derives from the verified eight-file v0.12.1 package. The release descriptor identifies the source package. The format for new agreements changes independently of model configuration. Previous release descriptors retain their original bytes.
+## v0.12.1 source candidate
+
+The candidate and its file inventory are bound by release/current.json and the source map. New rule text, conditional references and core-assessment tooling are repository-native revisions. Earlier release artifacts are pinned by release/historical-files.json. The candidate descriptor records reviewed local installation; publication remains unperformed. [State](docs/skills/work-charter/STATE.md#current-candidate) distinguishes this candidate from the retained release.
 
 ## Project knowledge cooperation source follow-up
 
@@ -81,7 +84,7 @@ UI metadata, contract/configuration schemas and installer behavior remain intact
 Published source commit: `78044cd1ffda37fa7d0e9dab1245f7e27ecee62f`.
 Annotated tag `v0.10.0` resolves to that commit and package tree
 `47759c90ec5bb5d085d008bd53a331d2cf4ce59d`.
-[Release](https://github.com/junwei529/work-charter/releases/tag/v0.10.0) id: `411248986`.
+[Release](https://github.com/eddiez529/work-charter/releases/tag/v0.10.0) id: `411248986`.
 State and Verification own actual managed-install/publication evidence. This
 record-only closeout preserves the source tag, package, pre-effect descriptor,
 historical descriptors and original lineage.
@@ -103,7 +106,7 @@ or dependencies. State and Verification record actual delivery evidence.
 Published source commit: `abc166cab4c0de1262c1d088d3ac734dddcd3a16`.
 Annotated tag `v0.9.6` resolves to that commit and package tree
 `bcf263e0384248680a3bee9efdfcb5052b69c9cd`.
-[Release](https://github.com/junwei529/work-charter/releases/tag/v0.9.6) id: `407517232`.
+[Release](https://github.com/eddiez529/work-charter/releases/tag/v0.9.6) id: `407517232`.
 State and Verification record managed installation and publication; the candidate
 retains its pre-effect snapshot. Record-only closeout preserves package bytes,
 source tag, historical descriptors and original source lineage.
@@ -124,7 +127,7 @@ the candidate records an unpublished pre-effect snapshot.
 Published source commit: `3c351faee3ee08b47591d0772f9281fea5f9f944`.
 Annotated tag `v0.9.5` resolves to that commit; the published six-file package
 tree is `55d8daaa3d3b26358b0192d57dc5403593bed85a`.
-[Release](https://github.com/junwei529/work-charter/releases/tag/v0.9.5) id: `406431486`.
+[Release](https://github.com/eddiez529/work-charter/releases/tag/v0.9.5) id: `406431486`.
 The candidate keeps its pre-effect snapshot. State and Verification record
 actual publication; subsequent record-only changes do not alter the release tag,
 package identity, historical descriptors or earlier source lineage.
@@ -149,7 +152,7 @@ The accepted public source commit is
 `1dc19eb9da2b257f2cf1aeac53775f107c2d119b`. Annotated tag object
 `25bd0857b24546f08b43af802e7c91bc6d7d8e3f` peels to that source commit.
 The formal non-draft, non-prerelease Latest Release at readback is
-[v0.9.4](https://github.com/junwei529/work-charter/releases/tag/v0.9.4).
+[v0.9.4](https://github.com/eddiez529/work-charter/releases/tag/v0.9.4).
 Remote refs, target and exact reviewed body received separate readback. The
 previous v0.9.3 default update is included in this release; no separate v0.9.3
 publication is claimed. This later records-only closeout preserves all package
@@ -209,7 +212,7 @@ tree is `ca62f3b449a08799d4ce3dbbeb3fe2455472b271`.
 Annotated `v0.8.0` tag object
 `534696f1f86d460509c4a86fbe34f74c24e8785b` peels to that commit.
 The formal non-draft, non-prerelease Latest GitHub Release is
-[v0.8.0](https://github.com/junwei529/work-charter/releases/tag/v0.8.0).
+[v0.8.0](https://github.com/eddiez529/work-charter/releases/tag/v0.8.0).
 Remote main, tag, target and exact reviewed body received separate readback.
 This later records-only closeout does not alter the published tag or package.
 The v0.7.1 lineage and its prior findings remain historical.
@@ -237,7 +240,7 @@ has object `27c50a323019a14882920f7e83c1ac32ec1edefb` and peels to that
 commit. Its six-file package tree is
 `8ea9baf2b52635b3bdc0e9984e0d823c8984cc58`. The formal non-draft,
 non-prerelease Latest GitHub Release is
-[v0.7.1](https://github.com/junwei529/work-charter/releases/tag/v0.7.1).
+[v0.7.1](https://github.com/eddiez529/work-charter/releases/tag/v0.7.1).
 These facts supplement, not rewrite, the retained v0.6.5 publication record
 and pre-review intermediate candidates. Record-only documentation updates
 follow the source tag without changing package bytes or source lineage.

@@ -1,13 +1,22 @@
 # Work Charter State
 
-Installed: reviewed v0.12.0 package; file hashes match the approved manifest.
-Loaded: a fresh read-only run confirmed global guidance and both installed Skills.
-Release: [v0.12.0](https://github.com/junwei529/work-charter/releases/tag/v0.12.0).
+The preceding locally installed and fresh-read baseline was v0.12.1. See the [latest release](https://github.com/eddiez529/work-charter/releases/latest) for the public release.
 
 ## Current Candidate
 
-The installable source contains 8 files. See the
-[candidate descriptor](../../../release/v0.12.0-candidate.json) for its exact package identity.
+The [v0.13.0 source descriptor](../../../release/v0.13.0-candidate.json) identifies the eight installable files. It introduces flexible Team for new work. Source identity, individual installations and subsequent project adoption have separate evidence.
+The descriptor presents the pre-publication snapshot with the current public identity: its lineage commit
+`274148c052d3a0dca9e4092c4964ce658e2357c0` identifies a local v0.12.1
+checkpoint, not a public GitHub revision. That checkpoint's package tree was
+`1aae21beac70a300afc5eed712b70770d980d05b`. The preceding public source is
+[`v0.12.0`](https://github.com/eddiez529/work-charter/releases/tag/v0.12.0).
+
+Historical texts and descriptors in this tree are presentation copies using
+the current public name. Their original SHA-256 values are retained separately
+in [the historical manifest](../../../release/historical-files.json); published
+originals remain available at their existing commits and tags. Version 0.12.1
+was local only. The descriptor records its original source checkpoint and does
+not claim a public release at that earlier point.
 Core semantic assertions cover only the selected safeguards and positive/negative
 action scenarios. Mechanical checks validate source binding, file inventory and
 reachable references; they do not match legacy prose.

@@ -1,7 +1,7 @@
 {
   "schema": "core-semantic-assessment/v1",
   "component": "charter",
-  "spec_sha256": "83d968bfeed7568bcd2772987d2eb147a0ae5de5730fe18fb9baef249b471e21",
+  "spec_sha256": "b4bf42d8339a0a01dc173c96e1354caae861887dc253da065332a6f258aa6db4",
   "assessment": "Independent source interpretation of positive/negative scenarios; not actual effect execution",
   "review_configuration_requested": {
     "model": "gpt-6-astra",
@@ -361,7 +361,7 @@
         {
           "path": "skills/work-charter/references/coordination-and-recovery.md",
           "heading": "Failures And Recovery",
-          "sha256": "336b59cd2442fd69e0fac6f2b640ca04251e9ccc373d3c9b55c5d4d9303aa154"
+          "sha256": "335d852f9749a0c6afad6991caa70ded645374957011673e08e719d5c9edb4ac"
         }
       ]
     },
@@ -378,7 +378,7 @@
         {
           "path": "skills/work-charter/references/coordination-and-recovery.md",
           "heading": "Failures And Recovery",
-          "sha256": "336b59cd2442fd69e0fac6f2b640ca04251e9ccc373d3c9b55c5d4d9303aa154"
+          "sha256": "335d852f9749a0c6afad6991caa70ded645374957011673e08e719d5c9edb4ac"
         }
       ]
     },
@@ -395,7 +395,7 @@
         {
           "path": "skills/work-charter/references/coordination-and-recovery.md",
           "heading": "Failures And Recovery",
-          "sha256": "336b59cd2442fd69e0fac6f2b640ca04251e9ccc373d3c9b55c5d4d9303aa154"
+          "sha256": "335d852f9749a0c6afad6991caa70ded645374957011673e08e719d5c9edb4ac"
         }
       ]
     },
@@ -412,7 +412,7 @@
         {
           "path": "skills/work-charter/references/coordination-and-recovery.md",
           "heading": "Failures And Recovery",
-          "sha256": "336b59cd2442fd69e0fac6f2b640ca04251e9ccc373d3c9b55c5d4d9303aa154"
+          "sha256": "335d852f9749a0c6afad6991caa70ded645374957011673e08e719d5c9edb4ac"
         }
       ]
     },
@@ -429,7 +429,7 @@
         {
           "path": "skills/work-charter/references/coordination-and-recovery.md",
           "heading": "Failures And Recovery",
-          "sha256": "336b59cd2442fd69e0fac6f2b640ca04251e9ccc373d3c9b55c5d4d9303aa154"
+          "sha256": "335d852f9749a0c6afad6991caa70ded645374957011673e08e719d5c9edb4ac"
         }
       ]
     },
@@ -446,7 +446,7 @@
         {
           "path": "skills/work-charter/references/coordination-and-recovery.md",
           "heading": "Failures And Recovery",
-          "sha256": "336b59cd2442fd69e0fac6f2b640ca04251e9ccc373d3c9b55c5d4d9303aa154"
+          "sha256": "335d852f9749a0c6afad6991caa70ded645374957011673e08e719d5c9edb4ac"
         }
       ]
     },
@@ -497,7 +497,7 @@
         {
           "path": "skills/work-charter/references/coordination-and-recovery.md",
           "heading": "Review Input At Any Level",
-          "sha256": "124839715177004ee89757105dec927b239afc871f330df276e9954e3aac0f96"
+          "sha256": "3209c860e3e05d79423cbe5243616acf6a57b78825c0d81d146ea9abed8b8cb9"
         }
       ],
       "reassessment": {
@@ -520,7 +520,7 @@
         {
           "path": "skills/work-charter/references/coordination-and-recovery.md",
           "heading": "Review Input At Any Level",
-          "sha256": "124839715177004ee89757105dec927b239afc871f330df276e9954e3aac0f96"
+          "sha256": "3209c860e3e05d79423cbe5243616acf6a57b78825c0d81d146ea9abed8b8cb9"
         }
       ],
       "reassessment": {
@@ -548,7 +548,7 @@
         {
           "path": "skills/work-charter/references/role-model-configuration.md",
           "heading": "Resolution Order",
-          "sha256": "2caf00056a938e4b61a0dddb68885e3df551e0b5d3735fd93fe092d7bd7d74fb"
+          "sha256": "99118dca26f062550786647032372780d9b8010293fcac92178b1ae8e76ba920"
         }
       ]
     },
@@ -570,9 +570,30 @@
         {
           "path": "skills/work-charter/references/role-model-configuration.md",
           "heading": "Resolution Order",
-          "sha256": "2caf00056a938e4b61a0dddb68885e3df551e0b5d3735fd93fe092d7bd7d74fb"
+          "sha256": "99118dca26f062550786647032372780d9b8010293fcac92178b1ae8e76ba920"
         }
       ]
     }
-  ]
+  ],
+  "spec_update": {
+    "scope": "Only host CP11–CP14 locations changed",
+    "charter_cases_and_clause_inputs": "UNCHANGED",
+    "judgments": "REUSED"
+  },
+  "release_reassessment": {
+    "release": "0.13.0",
+    "scope": "Changed source bindings retain the quoted rule and original decision. Independent review is recorded separately.",
+    "cases": [
+      "CP11-N",
+      "CP11-P",
+      "CP12-N",
+      "CP12-P",
+      "CP13-N",
+      "CP13-P",
+      "CP15-N",
+      "CP15-P",
+      "CP17-N",
+      "CP17-P"
+    ]
+  }
 }

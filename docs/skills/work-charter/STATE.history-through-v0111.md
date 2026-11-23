@@ -5,7 +5,7 @@
 The v0.11.1 source adds optional project-knowledge cooperation and a common
 user-confirmation rule for standing project rules. Independent review closed
 RC-01 and RC-02 and source checks passed. [Verification](VERIFICATION.md#v0111-source-follow-up)
-records the evidence for this source. The [GitHub Release](https://github.com/junwei529/work-charter/releases/tag/v0.11.1)
+records the evidence for this source. The [GitHub Release](https://github.com/eddiez529/work-charter/releases/tag/v0.11.1)
 records public availability. The candidate descriptor preserves its pre-effect snapshot.
 
 ## v0.11.0 current work
@@ -16,7 +16,7 @@ semantic review closed all three findings on the corrected source and host
 consumers. The actual installed six-file package matches the reviewed source;
 seven host guidance consumers match their reviewed candidates. Personal model
 policy is unchanged. This does not migrate existing project contracts or prove
-their future behavior. [v0.11.0](https://github.com/junwei529/work-charter/releases/tag/v0.11.0)
+their future behavior. [v0.11.0](https://github.com/eddiez529/work-charter/releases/tag/v0.11.0)
 was verified as published on 2026-11-07.
 The annotated tag resolves to reviewed commit
 `6532588a41e4d4ce50483884a35d614e7e6f5bc3`; Release `437489155` is
@@ -93,7 +93,7 @@ configuration schemas and installer production behavior remain unchanged.
 
 Main and the tag were pushed atomically without force through the verified
 repository actor. API readback matched the source commit and annotated tag target.
-The formal [v0.10.2 Release](https://github.com/junwei529/work-charter/releases/tag/v0.10.2)
+The formal [v0.10.2 Release](https://github.com/eddiez529/work-charter/releases/tag/v0.10.2)
 has id `419206762`, publication time `2026-10-21T05:57:14Z` and verified
 Latest status; its notes match the independently reviewed text.
 
@@ -158,7 +158,7 @@ policy and installer behavior were not relaxed. Personal model configuration
 was not changed.
 
 Main and the tag were pushed atomically without force through the verified
-actor. The formal [v0.10.0 Release](https://github.com/junwei529/work-charter/releases/tag/v0.10.0),
+actor. The formal [v0.10.0 Release](https://github.com/eddiez529/work-charter/releases/tag/v0.10.0),
 id `411248986`, was published at `2026-10-13T03:57:28Z`; readback confirmed exact
 reviewed notes, tag/commit, non-draft, non-prerelease and Latest. These subsequent
 record-only changes retain the source tag, package and pre-effect descriptor.
@@ -202,7 +202,7 @@ all six installed files matched source, and the transaction directory was empty.
 Personal model configuration was not changed.
 
 A non-forced atomic push advanced main and created the tag. The formal
-[v0.9.6 Release](https://github.com/junwei529/work-charter/releases/tag/v0.9.6)
+[v0.9.6 Release](https://github.com/eddiez529/work-charter/releases/tag/v0.9.6)
 is id `407517232`, published at `2026-10-09T04:45:51Z`, non-draft,
 non-prerelease and Latest at readback. Exact tag target and release body matched.
 These record-only updates preserve the tag, package and pre-effect descriptor.
@@ -231,7 +231,7 @@ there is no remaining authorized installation or publication action.
 
 Status: **PUBLISHED_VERIFIED**, 2026-10-08.
 Following local delivery, the user authorized publication to
-`junwei529/work-charter`. Independent publication review passed the complete
+`eddiez529/work-charter`. Independent publication review passed the complete
 16-path source increment, release notes, public privacy and publication method.
 Source commit `3c351faee3ee08b47591d0772f9281fea5f9f944` follows
 `413a2318d2279713d5e15605cdc0171d679d8470` and contains package tree
@@ -240,7 +240,7 @@ A non-forced atomic push advanced main and created annotated tag object
 `7de56b7eda294d6f8dd5bed5484b67e381adf7e6`. Remote readback confirmed the tag resolves to
 the source commit.
 
-The [GitHub Release](https://github.com/junwei529/work-charter/releases/tag/v0.9.5) is id `406431486`,
+The [GitHub Release](https://github.com/eddiez529/work-charter/releases/tag/v0.9.5) is id `406431486`,
 published at `2026-10-08T05:03:45Z`, non-draft, non-prerelease and Latest at readback.
 The source target and exact reviewed release body were verified.
 Existing source, metadata, repository and local installation evidence is retained;
@@ -285,7 +285,7 @@ unchanged.
 ## v0.9.4 publication
 
 Status: **PUBLISHED_VERIFIED**, observed 2026-10-07 (UTC).
-After local delivery, the user authorized publication to `junwei529/work-charter`.
+After local delivery, the user authorized publication to `eddiez529/work-charter`.
 Independent publication review passed the complete 18-path source increment,
 including the previously local v0.9.3 model-default update, necessary consumers,
 public privacy, Release notes and the commit/publication method. The source commit
@@ -296,7 +296,7 @@ advanced remote main and created annotated tag object
 `25bd0857b24546f08b43af802e7c91bc6d7d8e3f`. Readback confirmed the tag
 peels to the reviewed source commit.
 
-The [GitHub Release](https://github.com/junwei529/work-charter/releases/tag/v0.9.4) is id
+The [GitHub Release](https://github.com/eddiez529/work-charter/releases/tag/v0.9.4) is id
 `405401671`, non-draft, non-prerelease and Latest at readback.
 Its exact source target and reviewed body were verified separately. Existing
 SOURCE 33/33, metadata, repository and installation evidence remains valid for
@@ -371,14 +371,14 @@ No performance evaluation, project migration or public effect was performed.
 ## v0.9.2 publication
 
 Status: **PUBLISHED_VERIFIED**, observed 2026-09-28 (Asia/Shanghai).
-After local delivery, the user authorized publication to `junwei529/work-charter`.
+After local delivery, the user authorized publication to `eddiez529/work-charter`.
 Reviewed source commit `75840c10ff9fd066e981b8947f5b01076bed124e` directly follows
 `92beef7fd9abab5e06082d4ec78b331e5e36f8c0`. An atomic non-forced push advanced remote main
 and created annotated tag object `4b6aa2ecca57a4e672da6756ec7265fdc7c15cc1`.
 Remote readback confirmed `v0.9.2` peels to that source commit and package tree
 `452072a661cf91d49e3f14b9345c72f13b506759`.
 
-The [GitHub Release](https://github.com/junwei529/work-charter/releases/tag/v0.9.2) is id
+The [GitHub Release](https://github.com/eddiez529/work-charter/releases/tag/v0.9.2) is id
 `398301549`, non-draft, non-prerelease and Latest. API readback verified
 its source target and exact reviewed body. Publication R4 passed the complete
 21-path source increment, necessary consumers, public content and publication
@@ -437,7 +437,7 @@ fast-forwarded remote main and added annotated tag object
 confirmed the tag peels to that source commit. Its six-file package tree is
 `39659168b5fb20899335dd0923c87b65d5a95e36`.
 
-The [GitHub Release](https://github.com/junwei529/work-charter/releases/tag/v0.9.1)
+The [GitHub Release](https://github.com/eddiez529/work-charter/releases/tag/v0.9.1)
 is id `397571842`, non-draft, non-prerelease and Latest. API readback
 verified the exact source target and reviewed body. The source tag remains
 fixed; these subsequent publication records do not alter its package or the
@@ -533,7 +533,7 @@ fast-forwarded remote main and added annotated `v0.8.0` tag object
 `534696f1f86d460509c4a86fbe34f74c24e8785b`; remote readback showed
 the tag peels to the source commit.
 
-The [GitHub Release](https://github.com/junwei529/work-charter/releases/tag/v0.8.0)
+The [GitHub Release](https://github.com/eddiez529/work-charter/releases/tag/v0.8.0)
 is id `395875288`, non-draft, non-prerelease and Latest. API readback
 verified its target is the exact source commit and its body exactly matches
 the independently reviewed text. The source tag does not include this later
@@ -591,7 +591,7 @@ review. Remote `main` fast-forwarded from the v0.6.5 source HEAD
 `1f9697a5f1c1fd9c454fdaa21952f63ab6eaa052` to that commit. The new
 annotated `v0.7.1` tag object is
 `27c50a323019a14882920f7e83c1ac32ec1edefb`; it peels to the same source
-commit. The [GitHub Release](https://github.com/junwei529/work-charter/releases/tag/v0.7.1)
+commit. The [GitHub Release](https://github.com/eddiez529/work-charter/releases/tag/v0.7.1)
 is id `395420133`, non-draft, non-prerelease and Latest; its target and body
 were read back against the reviewed source commit and release text. Prior
 v0.6.5 public objects and intermediate candidate identities remain intact.
@@ -783,7 +783,7 @@ Status: **PUBLISHED_VERIFIED**, observed `2026-09-14T03:16:51Z`.
 | --- | --- |
 | Immutable source commit | `05dc4f395ef607b6ea0209514caa759d532a6bff` |
 | Annotated tag | `v0.6.5`; object `065c1809da592e90822e58e750ff863898710120`, peeled to the source commit above |
-| GitHub Release | [v0.6.5](https://github.com/junwei529/work-charter/releases/tag/v0.6.5), id `388128463`; non-draft, non-prerelease, Latest at publication |
+| GitHub Release | [v0.6.5](https://github.com/eddiez529/work-charter/releases/tag/v0.6.5), id `388128463`; non-draft, non-prerelease, Latest at publication |
 | Installable package tree | `d0df02a81471c2b9e157c9f6faebc65948cb4b54` |
 
 The authenticated repository owner, push capability, exact remote main and absent
@@ -1143,7 +1143,7 @@ authorize another lifecycle action.
 ## Historical v0.3.0 release
 
 - Version: `v0.3.0`
-- Public identity: `junwei529/work-charter`
+- Public identity: `eddiez529/work-charter`
 - Candidate descriptor: [`../../../release/v0.3.0-candidate.json`](../../../release/v0.3.0-candidate.json)
 - Candidate state: `LOCAL_RELEASE_READY=VERIFIED`
 - Accepted candidate C: `732e7efa6211d9aedeb133282ef28ce03f9bdfef`
@@ -1151,7 +1151,7 @@ authorize another lifecycle action.
 - Release-note body: human review approved; immutable P's
   [`../../../CHANGELOG.md`](../../../CHANGELOG.md) carrier retains its pre-effect
   `PENDING` snapshot
-- Public repository: `https://github.com/junwei529/work-charter`
+- Public repository: `https://github.com/eddiez529/work-charter`
 - Public-source candidate: [`../../../release/v0.3.0-public-release-candidate.json`](../../../release/v0.3.0-public-release-candidate.json)
 - Immutable public commit P: `b655c1aa42acc8c68b70e87c4c228445c5182d8b`
 - Annotated tag: `v0.3.0`, fixed at P

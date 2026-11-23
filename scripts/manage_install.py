@@ -31,7 +31,7 @@ ALLOWED_PACKAGE_FILE_SETS = frozenset({LEGACY_PACKAGE_FILES, V06_PACKAGE_FILES, 
 TRUSTED_PACKAGE_TREES = {
     "0.3.0": "0ac3cbb0f1fa8fa51d8f832c8127eabc9863ec9e",
 }
-SELF_TEST_SOURCE_VERSION = "0.12.0"
+SELF_TEST_SOURCE_VERSION = "0.12.1"
 
 
 class LifecycleError(RuntimeError):
@@ -591,15 +591,54 @@ def candidate_metadata(source, expected_version):
     source = resolved(source)
     path = source / "release" / f"v{expected_version}-candidate.json"
     try:
-        value = json.loads(path.read_text(encoding="utf-8"))
+        raw = path.read_bytes()
+        value = json.loads(raw.decode("utf-8"))
     except (OSError, UnicodeDecodeError, json.JSONDecodeError) as error:
         raise LifecycleError(f"candidate descriptor is unreadable: {error}") from error
     if not isinstance(value, dict) or not isinstance(value.get("package"), dict):
         raise LifecycleError("candidate descriptor must be an object with an object package")
+    identity = value.get("public_identity")
+    legacy_descriptor_sha256 = {
+        '0.10.0': '21837753850ddfa018cb0ee202d873f6f8680d6a8de54cbba216b8f21985c474',
+        '0.10.1': 'a35f7c53cb5aab4744b1674a8627c4b55b9c2add50ccceff8ad4a241186d3b36',
+        '0.10.2': 'a5e56485cbbd35988b283ab1c0d4792b3a66adc7d8a01514cd8fc82ce72f4d23',
+        '0.10.3': '26765de6623a6efb6d6d5d105a5a62c2f2d35796f2e7ee4488c04020fee6fe18',
+        '0.10.4': '92cfd26f75cebd02a3c7c30a6043aed50c2ea0f1d2dffd52e99d755f3f1ac8c4',
+        '0.11.0': 'a8a1271c268becfe67fb49f892b9ce0b2efb88bca924679b4a4d3ae4f3a800b3',
+        '0.11.1': '4295b07c1ccd71833d94846929086e47b1086310114ec7c163f60ab367c19bff',
+        '0.12.0': 'a636fb5e2407a07252da2f8e53f2c80db77b42a153014fda2794509e15b7c2d1',
+        '0.12.1': '9e4cfa3af01219176c2497e849745eafc5fb90006c4f865d066fb0a2bf982126',
+        '0.3.0': 'dea0efa49065aed580e82b88822ac119fe29afeefd4b8398c97649c981a4a8c7',
+        '0.4.0': '9f7443ab21ae9b4b7c1e5e31f331e3a667cbe333a49472d8adafd0fdef1b8693',
+        '0.4.1': '1c508cbcb80e09345f55a0a7d5ef8c72301c67f9ee71492bc74faa20907cd10d',
+        '0.5.0': 'ab91fa3f8dea0deeaa0fea94d7f74dc20fd43a7983dac855351097e955ed547e',
+        '0.6.0': '5890f3e7c73ed1d4046269a03b1385097a0596cca804a57e49a838d588aa96ff',
+        '0.6.1': 'e03b2a6781b0b156679568e08b9df114770de1ebec904f2bdf126491bf18ed1a',
+        '0.6.2': '9a379f98e384eb08b040bf776cd2cddc115dd27c124cd311e90a1d79466b6981',
+        '0.6.3': 'ee7cbe69cb7614f15c2611306c86539120b023b93d4f120de0f29d8c61737767',
+        '0.6.4': 'fd561fd8b90441cb5bba8ee6f791d79b043cfee26d34e48e0152439642c7f27a',
+        '0.6.5': '64596e7ae47ed9abcd4fe90b9fbfe042d6351ab0f57f0627edb45a9f6e7cb236',
+        '0.6.6': 'd61c43225dc919486ff78d0edc8d85d3a45b04eceeb9e1fa5ce815983ae85660',
+        '0.6.7': '1a8fb41f176038412b08aa57cac9b9e0f5bfcc0c5f122e0f78090e8a3695dbca',
+        '0.6.8': '5477e80a235e77b09ca8afb93ff3dbe5bb880c17ca2786474f4e780d8ab1130d',
+        '0.7.0': '656f021a2af4b8af6683a32b60a9c6e08fa8f1e7bd44611ad7f23cc33ed235b7',
+        '0.7.1': '01215b53f9c8dc93460d63abb0cefdacc4ac77ba96c500a0078215f1804f62dc',
+        '0.8.0': '5e4962e9b8333e60b4e45c96f0c3ed96a3c06e5fd7de202ba95c2c7d2f3d07c0',
+        '0.9.0': 'dba414a1b9af043656ef390a1e62973e2b02fdb7788b48a47c9a2bcea42a5249',
+        '0.9.1': '630dc93a4fa8a52223dbedff469bd26f60a7a6d9c37e6b18a9dd40c463660f68',
+        '0.9.2': '2a240398d15de81f0528b8d2edf0963a3db1af1c21c50aebd1ddd65b898d1792',
+        '0.9.3': '6c54e443cb3caeb79cd7518eb5155b392cb56f180e1c30d2d61adf4892852d34',
+        '0.9.4': '115e23a49013b118585963bf5cf2d866db86e501e4ada1e37e13ec1bc8b28b36',
+        '0.9.5': 'd09cf7bcd47ece3674f17e673aeddff718b7a30cf8f9c86bed9f5c71f05edb8a',
+        '0.9.6': 'f947a3a8fc930c948a919b21e5c1d26e5c32f2dc9d1b91b2fbdc26b3be22ed94',
+    }
+    legacy = (isinstance(identity, str)
+              and hashlib.sha256(identity.encode("utf-8")).hexdigest() == "388906932fdff6d1908eef5bf3c7041411a8a3e96addf76f1e538b7e576e8472"
+              and hashlib.sha256(raw).hexdigest() == legacy_descriptor_sha256.get(expected_version))
     if (
         value.get("schema") != "work-charter-local-release-candidate/v1"
         or value.get("product") != "work-charter"
-        or value.get("public_identity") != "junwei529/work-charter"
+        or (identity != "eddiez529/work-charter" and not legacy)
         or value.get("version") != expected_version
         or not isinstance(value.get("package", {}).get("tree"), str)
         or len(value["package"]["tree"]) != 40
@@ -607,6 +646,8 @@ def candidate_metadata(source, expected_version):
     ):
         raise LifecycleError("candidate descriptor identity mismatch")
     candidate_file_set(value)
+    if legacy:
+        value["public_identity"] = "eddiez529/work-charter"
     return value
 
 
@@ -694,7 +735,10 @@ def read_receipt(destination):
     if (
         receipt.get("schema") != RECEIPT_SCHEMA
         or receipt.get("product") != "work-charter"
-        or receipt.get("public_identity") != "junwei529/work-charter"
+        or not isinstance(receipt.get("public_identity"), str)
+        or (receipt["public_identity"] != "eddiez529/work-charter"
+            and hashlib.sha256(receipt["public_identity"].encode("utf-8")).hexdigest()
+            != "388906932fdff6d1908eef5bf3c7041411a8a3e96addf76f1e538b7e576e8472")
         or resolved(receipt.get("destination", "")) != destination
     ):
         raise LifecycleError("destination receipt is malformed, mismatched, or aliased")
@@ -770,7 +814,7 @@ def write_receipt(destination, metadata, files, receipt_destination=None):
         "package_sha256": package_digest(files),
         "package_tree": metadata["package"]["tree"],
         "product": "work-charter",
-        "public_identity": "junwei529/work-charter",
+        "public_identity": "eddiez529/work-charter",
         "schema": RECEIPT_SCHEMA,
         "version": metadata["version"],
     }
@@ -1928,7 +1972,7 @@ def create_test_source(
     descriptor = {
         "package": package_record,
         "product": "work-charter",
-        "public_identity": "junwei529/work-charter",
+        "public_identity": "eddiez529/work-charter",
         "schema": "work-charter-local-release-candidate/v1",
         "version": version,
     }
@@ -3275,7 +3319,7 @@ def self_test(source=None):
             "package_sha256": package_digest(wrong_tree_files),
             "package_tree": TRUSTED_PACKAGE_TREES["0.3.0"],
             "product": "work-charter",
-            "public_identity": "junwei529/work-charter",
+            "public_identity": "eddiez529/work-charter",
             "schema": RECEIPT_SCHEMA,
             "version": "0.3.0",
         }

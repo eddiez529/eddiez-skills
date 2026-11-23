@@ -67,7 +67,7 @@ Publication was separately authorized and completed on 2026-11-07. The original
 repository's main branch advanced by a non-force atomic push to reviewed commit
 `6532588a41e4d4ce50483884a35d614e7e6f5bc3`; annotated tag `v0.11.0`
 resolves to that commit. Git and GitHub API readback agreed. Release `437489155`
-is [published](https://github.com/junwei529/work-charter/releases/tag/v0.11.0), non-draft, non-prerelease and
+is [published](https://github.com/eddiez529/work-charter/releases/tag/v0.11.0), non-draft, non-prerelease and
 was read back as Latest; the release body matched the submitted notes. Actual
 push and Release creation exited successfully. Initial restricted-environment
 access/network failures and the prior failed v0.10.4 publication remain historical
@@ -752,7 +752,7 @@ An atomic Git push advanced main to the source commit and added annotated tag
 object `534696f1f86d460509c4a86fbe34f74c24e8785b`. Git and API
 readback agreed on main, tag object and peeled commit. The formal GitHub
 Release is
-[v0.8.0](https://github.com/junwei529/work-charter/releases/tag/v0.8.0),
+[v0.8.0](https://github.com/eddiez529/work-charter/releases/tag/v0.8.0),
 id `395875288`. API readback found it non-draft, non-prerelease, Latest,
 targeting the source commit, with the exact independently reviewed body.
 The records-only closeout requires its own mapped-file check and independent
@@ -842,13 +842,13 @@ natural adherence or the optional old-source Git-object membership.
 The source commit is `a27e8058061c674278ab30c6cd14d544b1c130db`;
 its `skills/work-charter` tree equals the accepted
 `8ea9baf2b52635b3bdc0e9984e0d823c8984cc58`. Before writing remotely,
-the actor was `junwei529`, the exact repository was `junwei529/work-charter`,
+the actor was `eddiez529`, the exact repository was `eddiez529/work-charter`,
 push/admin capability was reported, remote main matched the reviewed baseline,
 and the tag and Release were absent. An atomic Git push fast-forwarded remote
 main and added annotated tag object `27c50a323019a14882920f7e83c1ac32ec1edefb`;
 remote readback showed its peeled commit equals the source commit. The GitHub
 Release URL is
-`https://github.com/junwei529/work-charter/releases/tag/v0.7.1`, id
+`https://github.com/eddiez529/work-charter/releases/tag/v0.7.1`, id
 `395420133`. API readback verified non-draft, non-prerelease, target equal to
 the source commit, exact reviewed body, and equality with `releases/latest`.
 The first readback script failed while decoding UTF-8 API output using the
