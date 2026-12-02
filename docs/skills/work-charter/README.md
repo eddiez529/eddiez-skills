@@ -2,7 +2,7 @@
 
 **English** | [简体中文](README.zh-CN.md)
 
-**Latest release:** [v0.13.0](https://github.com/eddiez529/eddiez-skills/releases/tag/v0.13.0) · `main` adds clearer Team planning and review ownership · [Design](DESIGN.md) · [State](STATE.md) · [Verification](VERIFICATION.md)
+**Latest release:** [v0.13.1](https://github.com/eddiez529/eddiez-skills/releases/tag/work-charter-v0.13.1) · [Design](DESIGN.md) · [State](STATE.md) · [Verification](VERIFICATION.md)
 
 Long-running coding projects rarely stall on the first prompt—they stall three sessions later, when context drifts, parallel branches collide, or nobody is sure who owns the review.
 
@@ -17,7 +17,7 @@ Start with the lightest setup that fits the task—extra roles and handoffs have
 | **Direct** | One delivery owner (`D`) handles investigation, implementation, checks, and fixes end to end. Add a recovery checkpoint or independent review only when the task calls for it. | Most single-thread work, including sustained tasks that only need a focused second pair of eyes. |
 | **Team** | An orchestrator (`O`) sets direction, coordinates dependencies, and owns integration; one or more delivery owners (`D`) build and repair their own workstreams; an independent reviewer (`R`) checks plans and implementations where needed. | Multi-workstream projects where steering priorities and implementing code belong in separate threads. |
 
-On `main`, Team agreements spell out planning and review ownership explicitly: `O` owns cross-workstream plans and integration, each `D` owns and fixes its assigned workstream, and one continuing `R` reviews related plans and code without authoring the fixes itself.
+Team agreements spell out planning and review ownership explicitly: `O` owns cross-workstream plans and integration, each `D` owns and fixes its assigned workstream, and one continuing `R` reviews related plans and code without authoring the fixes itself.
 
 ## What one agreement settles
 
@@ -58,7 +58,7 @@ If you also want structured handoff notes and living runbooks inside the repo, W
 
 The installable Skill package lives in [`skills/work-charter/`](../../../skills/work-charter).
 
-For managed install, update, or rollback, check out a published Release tag (such as [`v0.13.0`](https://github.com/eddiez529/eddiez-skills/releases/tag/v0.13.0)) and run [`scripts/manage_install.py`](../../../scripts/manage_install.py). All mutating commands run as a dry-run by default; pass `--destination`, `--expected-version`, and the package tree hash verified independently from the GitHub Release (`--trusted-target-package-tree`), then add `--apply` once the plan looks right.
+For managed install, update, or rollback, check out a published Release tag (such as [`work-charter-v0.13.1`](https://github.com/eddiez529/eddiez-skills/releases/tag/work-charter-v0.13.1)) and run [`scripts/manage_install.py`](../../../scripts/manage_install.py). All mutating commands run as a dry-run by default; pass `--destination`, `--expected-version`, and the package tree hash verified independently from the GitHub Release (`--trusted-target-package-tree`), then add `--apply` once the plan looks right.
 
 Role-model configuration is optional—by default, Work Charter uses whatever model selection your host permits. If you want per-role defaults, see [`role-models.default.yaml`](../../../skills/work-charter/assets/role-models.default.yaml); you can override them in `~/.config/work-charter/role-models.yaml`.
 

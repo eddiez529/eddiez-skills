@@ -6,7 +6,7 @@ The [source candidate](../../../release/v0.13.1-candidate.json) clarifies Team
 plan ownership, the return route for review findings, and review of affected
 consumers. It follows the tagged v0.13.0 package.
 
-The preceding locally installed and fresh-read baseline was v0.12.1. See the [latest release](https://github.com/eddiez529/eddiez-skills/releases/tag/v0.13.0) for the public release.
+The preceding locally installed and fresh-read baseline was v0.12.1. See the [latest release](https://github.com/eddiez529/eddiez-skills/releases/tag/work-charter-v0.13.1) for the public release.
 
 ## Current Candidate
 

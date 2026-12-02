@@ -8,7 +8,7 @@
 
 | Skill | 什么时候用得上 | 稳定版 |
 |---|---|---|
-| [Work Charter](docs/skills/work-charter/README.zh-CN.md) | 任务跨会话，需要分工、审查或交接。 | [v0.13.0](https://github.com/eddiez529/eddiez-skills/releases/tag/v0.13.0) |
+| [Work Charter](docs/skills/work-charter/README.zh-CN.md) | 任务跨会话，需要分工、审查或交接。 | [v0.13.1](https://github.com/eddiez529/eddiez-skills/releases/tag/work-charter-v0.13.1) |
 | [Project Docs](docs/skills/manage-project-docs/README.zh-CN.md) | 换一个会话，也能找到关键决定、验证结果和下一步。 | [v0.7.0](https://github.com/eddiez529/manage-project-docs/releases/tag/v0.7.0) |
 | [Use PowerShell Safely](docs/skills/use-powershell-safely/README.zh-CN.md) | 要从 PowerShell 调用其他程序或 WSL，处理引号、编码或进程问题。 | [v0.3.6](https://github.com/eddiez529/use-powershell-safely/releases/tag/v0.3.6) |
 
@@ -37,5 +37,5 @@ $work-charter
 在 Codex 中，使用稳定版链接里的仓库与标签，再指定详情页所列的 Skill 目录。各 Skill 独立发版。
 
 ```text
-$skill-installer 从 eddiez529/eddiez-skills 安装 Work Charter，使用 --ref v0.13.0 --path skills/work-charter。
+$skill-installer 从 eddiez529/eddiez-skills 安装 Work Charter，使用 --ref work-charter-v0.13.1 --path skills/work-charter。
 ```

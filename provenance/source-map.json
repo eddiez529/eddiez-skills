@@ -65,13 +65,13 @@
       "destination": "README.md",
       "kind": "repository-native",
       "note": "Collection candidate. Imported Skill inputs are identified in release/skills.json.",
-      "target_sha256": "763a7b0ab8b9488805f19229ce4bb231755b35935c812b89f6cee9ac34a4f750"
+      "target_sha256": "4be1b8495465bce2a03d3080b04f3dda9d5952eedc60ab5f59b1001a025cb263"
     },
     {
       "destination": "README.zh-CN.md",
       "kind": "repository-native",
       "note": "Collection candidate. Imported Skill inputs are identified in release/skills.json.",
-      "target_sha256": "937346c14d428034e20c545b2d0d04e75c953d341db5559bc6238a8fce4d26f3"
+      "target_sha256": "379371a84ec7f998d4f50399de9675c90f0e2f7212c32aa985ca5e0d9c304076"
     },
     {
       "destination": "archive/source-check-v0.11.1.py.txt",
@@ -125,13 +125,13 @@
       "destination": "docs/skills/work-charter/README.md",
       "kind": "repository-native",
       "note": "Collection candidate. Imported Skill inputs are identified in release/skills.json.",
-      "target_sha256": "032610e5c60847aca6283e08b6a93905421dfe97f3f69f7f1ccc79d4b8ddde36"
+      "target_sha256": "8b6ba1b2b9fcdf53daee78838dca581049ef5ef96d68a68825577009a19dc8f4"
     },
     {
       "destination": "docs/skills/work-charter/README.zh-CN.md",
       "kind": "repository-native",
       "note": "Collection candidate. Imported Skill inputs are identified in release/skills.json.",
-      "target_sha256": "2b9b2448e6f50fc980eba682597c10d03e2574d85a040a83158b25c51921fd29"
+      "target_sha256": "7950e55e11b6f489020f926d59d02358593f6968102f48225a05a20747776592"
     },
     {
       "destination": "docs/skills/work-charter/STATE.history-through-v0111.md",
@@ -143,7 +143,7 @@
       "destination": "docs/skills/work-charter/STATE.md",
       "kind": "repository-native",
       "note": "Collection candidate. Imported Skill inputs are identified in release/skills.json.",
-      "target_sha256": "f09cb26163dced66a78abec8f754d79c03dbdeabbf9451d0e17ca23568ac6c78"
+      "target_sha256": "36956eaa24b54d4d70da1850a82236f3f3d7600302af74c16682bec3357091de"
     },
     {
       "destination": "docs/skills/work-charter/VERIFICATION.history-through-v0111.md",
@@ -155,7 +155,7 @@
       "destination": "docs/skills/work-charter/VERIFICATION.md",
       "kind": "repository-native",
       "note": "Collection candidate. Imported Skill inputs are identified in release/skills.json.",
-      "target_sha256": "b86f59a51ad9ec3a64943e01d9c9b79f4c0e29dd137e9b1b7ba8bf55b2d01f5c"
+      "target_sha256": "56ce8e6f740f0baac7169558162c2d355b66170e3676e4af572d70c4f04e7623"
     },
     {
       "destination": "evals/README.md",
@@ -641,7 +641,7 @@
       "destination": "release/skills.json",
       "kind": "repository-native",
       "note": "Collection candidate. Imported Skill inputs are identified in release/skills.json.",
-      "target_sha256": "a13dc45221f32bf596a3284423e881a41b1d202e3e3b3e1881d6302920ae431f"
+      "target_sha256": "84b2a60ad4dfca2503256e4ffeadb8ab57997cb96526b356fabc441c05c337fb"
     },
     {
       "destination": "release/use-powershell-safely/v0.3.6-candidate.json",
@@ -917,8 +917,8 @@
           "source_path": "evals/check-fixtures.ps1"
         }
       ],
-      "target_normalized_sha256": "be92fa020ee4ebbd8a90416f939495cc14e4b2ae0b58fb52c8cc7bf0737dafed",
-      "target_sha256": "be92fa020ee4ebbd8a90416f939495cc14e4b2ae0b58fb52c8cc7bf0737dafed",
+      "target_normalized_sha256": "99ce9f389b1a3d3df51e46ab480a45138cbe0fdc75cf527c8fdb4efe3b1fb5bd",
+      "target_sha256": "99ce9f389b1a3d3df51e46ab480a45138cbe0fdc75cf527c8fdb4efe3b1fb5bd",
       "transform": "UTF-8 without BOM, LF newlines, standalone ownership and links; product package behavior unchanged"
     },
     {

@@ -8,7 +8,7 @@ Practical coding-agent Skills built while maintaining long-running personal proj
 
 | Skill | When to use it | Stable release |
 |---|---|---|
-| [Work Charter](docs/skills/work-charter/README.md) | You need to coordinate work or hand it off across sessions. | [v0.13.0](https://github.com/eddiez529/eddiez-skills/releases/tag/v0.13.0) |
+| [Work Charter](docs/skills/work-charter/README.md) | You need to coordinate work or hand it off across sessions. | [v0.13.1](https://github.com/eddiez529/eddiez-skills/releases/tag/work-charter-v0.13.1) |
 | [Project Docs](docs/skills/manage-project-docs/README.md) | A new session needs to find what changed, what was verified, and what comes next. | [v0.7.0](https://github.com/eddiez529/manage-project-docs/releases/tag/v0.7.0) |
 | [Use PowerShell Safely](docs/skills/use-powershell-safely/README.md) | A Windows command crosses PowerShell, another program, or WSL. | [v0.3.6](https://github.com/eddiez529/use-powershell-safely/releases/tag/v0.3.6) |
 
@@ -37,5 +37,5 @@ Read the full walkthrough and model-preset notes in the [Work Charter guide](doc
 In Codex, use the repository and tag from the stable release link, plus the Skill path from its guide. Each Skill has its own releases.
 
 ```text
-$skill-installer Install Work Charter from eddiez529/eddiez-skills with --ref v0.13.0 --path skills/work-charter.
+$skill-installer Install Work Charter from eddiez529/eddiez-skills with --ref work-charter-v0.13.1 --path skills/work-charter.
 ```

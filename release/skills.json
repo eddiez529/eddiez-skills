@@ -35,10 +35,10 @@
       "repository": "eddiez529/work-charter"
     },
     "stable": {
-      "commit": "163fccb7b3d8c2667bc8c6b0df0a18506679b84c",
-      "ref": "v0.13.0",
+      "commit": "f1ca9b08a2843172660db41bd0e61c4f5de3757a",
+      "ref": "work-charter-v0.13.1",
       "repository": "eddiez529/eddiez-skills",
-      "tree": "53f0520c865046675471de3475de0fa131879357"
+      "tree": "6cab22c47c37d399e9aa7162365d41e86f3b2443"
     }
   }
 }
