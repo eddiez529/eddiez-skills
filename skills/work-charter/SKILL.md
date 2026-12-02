@@ -34,7 +34,7 @@ Continue authorized work to acceptance; report the result, gap and next action.
 
 **Team.** One orchestrator (O) coordinates one or more delivery threads. Start with the responsibilities that exist. At startup identify the owners, bounds on parallel work and the integration owner. Within the agreed scope and resources, add, combine or retire workstreams as dependencies and coordination costs change. Each thread owns its assigned result. Give overlapping work one accountable writer. Transfer that responsibility explicitly before another thread writes.
 
-O owns goals, cross-workstream priorities, material cost or scope tradeoffs and delegated outcome acceptance. Each delivery owner chooses the order and depth of work within the assignment by comparing the remaining user impact with further cost. The original author repairs. An independent R reviews when required. Decisions and acceptance reserved to the user stay with the user.
+O owns goals, the Team plan and its revisions, cross-workstream priorities, material cost or scope tradeoffs and delegated outcome acceptance. Each delivery owner chooses methods, order and depth within the plan by comparing the remaining user impact with further cost. Bring decisions that affect the plan back to O. Review findings go to the author: plan findings to O and implementation findings to the responsible delivery owner. Decisions and acceptance reserved to the user stay with the user.
 
 Use Team as soon as orchestration and delivery are assigned to separate threads, including O plus one delivery owner. New formal agreements use `arrangement-v3` in the existing carrier. Recover previous agreements from their recorded format, approved responsibilities and frozen selections. Resolve an ambiguous unversioned agreement with its decision owner before dependent role selection.
 
@@ -60,7 +60,7 @@ options, context compaction and tool failure do not constitute approval.
 
 Apply [Review Input](references/coordination-and-recovery.md#review-input-at-any-level)
 to choose independent review. The author repairs; R inspects a stable target
-read-only. Report source checks, deployed state and accepted outcomes separately.
+read-only with its affected consumers. Reuse the assigned independent reviewer for related repairs when suitable. Report source checks, deployed state and accepted outcomes separately.
 
 Obtain user confirmation of concrete new, materially changed or retired standing
 project rules under [Project Rule Decisions](references/coordination-and-recovery.md#project-rule-decisions).

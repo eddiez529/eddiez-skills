@@ -1,5 +1,11 @@
 # Provenance And Transformation Boundary
 
+## v0.13.1 source follow-up
+
+The [source candidate](release/v0.13.1-candidate.json) derives from public
+v0.13.0. The package changes are in the entrypoint and coordination reference.
+The historical manifest retains the v0.13.0 descriptor.
+
 ## v0.13.0 source candidate
 
 This local successor derives from the verified eight-file v0.12.1 package. The release descriptor identifies the source package. The format for new agreements changes independently of model configuration. Previous release descriptors retain their original bytes.

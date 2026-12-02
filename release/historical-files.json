@@ -1,4 +1,5 @@
 {
+  "current_descriptor_pre_rename_sha256": "2da92ccae5c60a1d0a23abef7f10ae1110a32ca5f78e583795f793461bdfed91",
   "files": {
     "release/v0.10.0-candidate.json": "ef03266afc74ac2d3f80d74323d17968909e454d5e56ee9b2312c840fa305ded",
     "release/v0.10.1-candidate.json": "bc5e9b02c7c0a77792f487e25ea22496885508ee6b6f42ee4db36cca2a7e9e26",
@@ -9,6 +10,7 @@
     "release/v0.11.1-candidate.json": "0e531f2164d42c91c67dbc61a0017427a422181b3f63f7fc3fdf67f284417439",
     "release/v0.12.0-candidate.json": "290fdd51e641fb42f8783834b0bae9c27d2c4252795e075895a34493c72db93a",
     "release/v0.12.1-candidate.json": "6f10b7df7833c40b6473106495df61ac400bbf86d7aa0b813874dcd1941af7de",
+    "release/v0.13.0-candidate.json": "5ad1c9a7c58fe971a0f6241cb65b0a75e5e0e1a0a24aed36e632d4280eeed382",
     "release/v0.3.0-candidate.json": "a84ab2cd61051ba7330577e898914ceeb3c875039f49c8b65277ed26caed9e02",
     "release/v0.3.0-local-release-receipt.json": "80656d5664a15e1886750ec1e3e39b54de5a190cbc19c1e5ff98a70fcbfc1ee7",
     "release/v0.3.0-public-release-candidate.json": "853a8eb6ec4065f670bbe4f7a6cdd6d68ef527b1275b2608fc167e87d72a6e58",
@@ -77,6 +79,5 @@
     "release/v0.9.4-candidate.json": "115e23a49013b118585963bf5cf2d866db86e501e4ada1e37e13ec1bc8b28b36",
     "release/v0.9.5-candidate.json": "d09cf7bcd47ece3674f17e673aeddff718b7a30cf8f9c86bed9f5c71f05edb8a",
     "release/v0.9.6-candidate.json": "f947a3a8fc930c948a919b21e5c1d26e5c32f2dc9d1b91b2fbdc26b3be22ed94"
-  },
-  "current_descriptor_pre_rename_sha256": "2da92ccae5c60a1d0a23abef7f10ae1110a32ca5f78e583795f793461bdfed91"
+  }
 }

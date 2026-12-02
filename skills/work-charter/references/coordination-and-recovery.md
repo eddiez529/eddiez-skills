@@ -61,7 +61,9 @@ project rules and their scope before they take effect, regardless of filename.
 Keep unconfirmed proposals outside active instructions. Maintain ordinary facts,
 verified procedures and evidence within task authority; faithful recording of a
 confirmed rule uses that existing confirmation. Project Docs can guide placement;
-this decision rule remains available in standalone Charter use.
+this decision rule remains available in standalone Charter use. With each
+proposed new standing clause, identify an existing clause to merge or retire,
+or explain the distinct need, for the user's combined decision.
 
 ### Conflicting Rules And Reserved Decisions
 
@@ -98,7 +100,7 @@ including transfer, deployment, recovery, coordination and user attention.
 Failed premises, repeated non-progress or duplicated capability trigger comparison
 of concrete alternatives.
 
-The delivery owner researches and ranks in-scope choices against the user's outcome. O resolves cross-workstream tradeoffs and total cost early enough to guide investment and accepts delegated outcomes.
+In Direct, the delivery owner researches and ranks in-scope choices against the user's outcome. In Team, O authors and revises the plan, resolves cross-workstream tradeoffs and total cost early enough to guide investment, and accepts delegated outcomes. Each delivery owner chooses implementation details within the plan and takes necessary plan changes back to O.
 R researches evidence for its judgment while the author retains design choice.
 
 Stop research when the evidence supports the current in-scope route choice;
@@ -171,7 +173,7 @@ author; saving, discoverability and observed reuse are separately evidenced.
 Continue the approved outcome through implementation, checks, required review,
 same-scope repair and agreed acceptance. Internal steps use the existing outcome
 authorization; preserve user-fixed planning-only and next-phase boundaries.
-The original author receives findings and repairs. Reuse the same valid independent reviewer. Team O handles cross-workstream exceptions and delegated acceptance. Recover a different recorded agreement through its compatibility branch.
+The original author receives findings and repairs. In Team, plan findings return to O and implementation findings to the responsible delivery owner. Reuse the same valid independent reviewer. Team O handles cross-workstream exceptions and delegated acceptance. Recover a different recorded agreement through its compatibility branch.
 
 A handoff identifies recipient, current checkpoint, requested action/result and
 usable return route. Choose an authorized carrier whose capability supports that
@@ -309,9 +311,8 @@ at their authorized evidence owners.
 
 For an affected change, retain its problem, selected replacement, important
 rejected alternatives and verification at the existing design/decision owner.
-Update the source and actual consumers together. With a new standing clause,
-propose an old clause to merge/retire, or explain the distinct need, for the user's
-combined decision.
+Update the source and actual consumers together. For a standing rule change,
+apply [Project Rule Decisions](#project-rule-decisions).
 
 Keep source, installed copy, actual loading and observed behavior distinct.
 Reconcile changes at the next affected action; idle roles resume when needed.

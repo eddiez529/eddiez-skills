@@ -52,14 +52,14 @@
     {
       "destination": "LICENSE",
       "kind": "repository-native",
-      "target_sha256": "f1793a6ca42dfb611dd204fbc06f3c064bc028f748b9374439e865c5c7e8e5e6",
-      "note": "Public identity rename; original attribution and license retained in public history"
+      "note": "Public identity rename; original attribution and license retained in public history",
+      "target_sha256": "f1793a6ca42dfb611dd204fbc06f3c064bc028f748b9374439e865c5c7e8e5e6"
     },
     {
       "destination": "PROVENANCE.md",
       "kind": "repository-native",
-      "note": "Local v0.13.0 source, documentation or evidence binding. Historical inputs retained.",
-      "target_sha256": "fd6f9691bb60faccb7f4cb5e1baa6809b4223a72bf26e59db2b894cdcffa18d0"
+      "note": "v0.13.1 portable coordination source follow-up.",
+      "target_sha256": "7dffc687bf56de9e574960c4657e8d470ced7fc58dd72819154c8615b5b350e2"
     },
     {
       "destination": "README.md",
@@ -106,8 +106,8 @@
     {
       "destination": "docs/skills/work-charter/STATE.md",
       "kind": "repository-native",
-      "note": "Local v0.13.0 source, documentation or evidence binding. Historical inputs retained.",
-      "target_sha256": "c1369420f58480ea7b8bc8311b8e57e80039cd2d1bc2d906ea9510e9b195ac93"
+      "note": "v0.13.1 portable coordination source follow-up.",
+      "target_sha256": "0a2f9d84573f705c5104fac9d2c1b15b934d6a8ed9ba3e351bdf654cb1383fc3"
     },
     {
       "destination": "docs/skills/work-charter/VERIFICATION.history-through-v0111.md",
@@ -118,8 +118,8 @@
     {
       "destination": "docs/skills/work-charter/VERIFICATION.md",
       "kind": "repository-native",
-      "note": "Local v0.13.0 source, documentation or evidence binding. Historical inputs retained.",
-      "target_sha256": "dc7885d4c156974f085c5f5519f5542f36ffa585cbbf9a245024be36716d4732"
+      "note": "v0.13.1 portable coordination source follow-up.",
+      "target_sha256": "8f9775f8dac1930b157c1b851a12b6df3c642d74e2ef0159e7eae5717bd48c3a"
     },
     {
       "destination": "evals/README.md",
@@ -205,7 +205,7 @@
       "destination": "evals/core-protections/witness-charter.json",
       "kind": "repository-native",
       "note": "Local v0.13.0 source, documentation or evidence binding. Historical inputs retained.",
-      "target_sha256": "4ef751c564b04272eebd06bae5687e79258e5492389ada2526e255487c2c3e28"
+      "target_sha256": "cb5a0382e15851e6c3cd9e4af9ec01bc28f19d1f576d00a3eda0f5d5aeec8b73"
     },
     {
       "destination": "evals/fixtures/cold-resume/AGENTS.md",
@@ -586,14 +586,14 @@
     {
       "destination": "release/current.json",
       "kind": "repository-native",
-      "note": "Local v0.13.0 source, documentation or evidence binding. Historical inputs retained.",
-      "target_sha256": "888191be641cf64b01e94410a25f88cd95b3e85858c6aaa120021f07f81e708a"
+      "note": "v0.13.1 portable coordination source follow-up.",
+      "target_sha256": "2bf813cbe4470568b694ac320cb3e25b8199ddedf620c0cb73e1d6d1914ce70a"
     },
     {
       "destination": "release/historical-files.json",
       "kind": "repository-native",
-      "note": "Local v0.13.0 source, documentation or evidence binding. Historical inputs retained.",
-      "target_sha256": "d20307165f69e6681342eef5e5200ca3ffe2825c7b54dca2b1022d853f5f0af2"
+      "note": "v0.13.1 portable coordination source follow-up.",
+      "target_sha256": "dec324153a30e3ccf1ba1f6fafc0a2f746f73a9712b9d4fea2601f54804caec7"
     },
     {
       "destination": "release/v0.10.0-candidate.json",
@@ -654,6 +654,12 @@
       "kind": "repository-native",
       "note": "Local v0.13.0 Work Charter candidate descriptor",
       "target_sha256": "5ad1c9a7c58fe971a0f6241cb65b0a75e5e0e1a0a24aed36e632d4280eeed382"
+    },
+    {
+      "destination": "release/v0.13.1-candidate.json",
+      "kind": "repository-native",
+      "note": "v0.13.1 portable coordination source follow-up.",
+      "target_sha256": "b21d6c1d7bf639eb2426b34a01e659a0a5c7b10445a2e31b684eb5ddceda6c19"
     },
     {
       "destination": "release/v0.3.0-candidate.json",
@@ -839,8 +845,8 @@
           "source_path": "evals/check-fixtures.ps1"
         }
       ],
-      "target_normalized_sha256": "717ed580e7c9dd1aceccc0fd2b551c1803a5a65e0328bd9231c10b81087ad069",
-      "target_sha256": "717ed580e7c9dd1aceccc0fd2b551c1803a5a65e0328bd9231c10b81087ad069",
+      "target_normalized_sha256": "3cd02f582dff601c839c5988ac52951966ce42a1be17be0f7923d945b607a757",
+      "target_sha256": "3cd02f582dff601c839c5988ac52951966ce42a1be17be0f7923d945b607a757",
       "transform": "UTF-8 without BOM, LF newlines, standalone ownership and links; product package behavior unchanged"
     },
     {
@@ -864,8 +870,8 @@
     {
       "destination": "skills/work-charter/SKILL.md",
       "kind": "repository-native",
-      "note": "Local v0.13.0 source, documentation or evidence binding. Historical inputs retained.",
-      "target_sha256": "6710e0207114a97eb7b9b2ab84a7ddbcd282e3824368b7acab35e9c3fc871703"
+      "note": "v0.13.1 portable coordination source follow-up.",
+      "target_sha256": "7a9b3ac88435e639bdec5168ea5ea39932cf2827d824e8660a2eddb07cc70db5"
     },
     {
       "destination": "skills/work-charter/agents/openai.yaml",
@@ -897,8 +903,8 @@
     {
       "destination": "skills/work-charter/references/coordination-and-recovery.md",
       "kind": "repository-native",
-      "note": "Local v0.13.0 source, documentation or evidence binding. Historical inputs retained.",
-      "target_sha256": "0026af001d73f2f66a60ff83deb7d079a425a99d08aed26af077e1c323e8fd11"
+      "note": "v0.13.1 portable coordination source follow-up.",
+      "target_sha256": "13165bb6e0b5c4a45b945e951d5e925b4987a87791855af181415481f5f16bd6"
     },
     {
       "destination": "skills/work-charter/references/legacy-agreements.md",

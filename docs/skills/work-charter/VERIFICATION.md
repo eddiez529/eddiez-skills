@@ -1,5 +1,11 @@
 # Work Charter Verification
 
+## v0.13.1 source follow-up
+
+Check the repository inventory and package identity. The existing core scenarios
+identify clauses for reassessment when their source text changes. Earlier
+installation and runtime results apply to their recorded package revisions.
+
 The preceding locally installed and fresh-read baseline was v0.12.1. See the [latest release](https://github.com/eddiez529/work-charter/releases/latest) for the public release.
 
 ## Current Candidate
