@@ -10,7 +10,7 @@
 |---|---|---|
 | [Work Charter](docs/skills/work-charter/README.zh-CN.md) | 任务跨会话，需要分工、审查或交接。 | [v0.13.1](https://github.com/eddiez529/eddiez-skills/releases/tag/work-charter-v0.13.1) |
 | [Project Docs](docs/skills/manage-project-docs/README.zh-CN.md) | 换一个会话，也能找到关键决定、验证结果和下一步。 | [v0.7.0](https://github.com/eddiez529/manage-project-docs/releases/tag/v0.7.0) |
-| [Use PowerShell Safely](docs/skills/use-powershell-safely/README.zh-CN.md) | 要从 PowerShell 调用其他程序或 WSL，处理引号、编码或进程问题。 | [v0.3.6](https://github.com/eddiez529/use-powershell-safely/releases/tag/v0.3.6) |
+| [Use PowerShell Safely](docs/skills/use-powershell-safely/README.zh-CN.md) | 要从 PowerShell 调用其他程序或 WSL，处理引号、编码或进程问题。 | [v0.3.7](https://github.com/eddiez529/eddiez-skills/releases/tag/use-powershell-safely-v0.3.7) |
 
 ## 主打：Work Charter
 

@@ -65,13 +65,13 @@
       "destination": "README.md",
       "kind": "repository-native",
       "note": "Collection candidate. Imported Skill inputs are identified in release/skills.json.",
-      "target_sha256": "4be1b8495465bce2a03d3080b04f3dda9d5952eedc60ab5f59b1001a025cb263"
+      "target_sha256": "555594b7dee4009d0d8c5d50e516f0cdfbac95e37930f55addbd8efe13ac30df"
     },
     {
       "destination": "README.zh-CN.md",
       "kind": "repository-native",
       "note": "Collection candidate. Imported Skill inputs are identified in release/skills.json.",
-      "target_sha256": "379371a84ec7f998d4f50399de9675c90f0e2f7212c32aa985ca5e0d9c304076"
+      "target_sha256": "83e96a69f52aeb165fc3a17f9f555c3a7188c6f432b56d58020617803944b491"
     },
     {
       "destination": "archive/source-check-v0.11.1.py.txt",
@@ -107,13 +107,13 @@
       "destination": "docs/skills/use-powershell-safely/README.md",
       "kind": "repository-native",
       "note": "Collection candidate. Imported Skill inputs are identified in release/skills.json.",
-      "target_sha256": "7d848335b4c649cb49d5339586fd8dd3bbae4d277eac5250b2062575c87a2515"
+      "target_sha256": "db4e463881ccb4e130c98bb3361cfe5cc20c2ce46d579ca0696d492993d0e751"
     },
     {
       "destination": "docs/skills/use-powershell-safely/README.zh-CN.md",
       "kind": "repository-native",
       "note": "Collection candidate. Imported Skill inputs are identified in release/skills.json.",
-      "target_sha256": "bf7c2470dd0aae4740f7a090af090a790b56056ecba869fb141d78962a8e236a"
+      "target_sha256": "1bcb397509fe575b5cf5fe9120293bfa358e3c4cb5f82ee49fce9e4f93690225"
     },
     {
       "destination": "docs/skills/work-charter/DESIGN.md",
@@ -641,7 +641,7 @@
       "destination": "release/skills.json",
       "kind": "repository-native",
       "note": "Collection candidate. Imported Skill inputs are identified in release/skills.json.",
-      "target_sha256": "84b2a60ad4dfca2503256e4ffeadb8ab57997cb96526b356fabc441c05c337fb"
+      "target_sha256": "95b74b7b39f044de07d11fad61a8d38268aa1fe6522e2c5b3118e342862df395"
     },
     {
       "destination": "release/use-powershell-safely/v0.3.6-candidate.json",
@@ -917,8 +917,8 @@
           "source_path": "evals/check-fixtures.ps1"
         }
       ],
-      "target_normalized_sha256": "99ce9f389b1a3d3df51e46ab480a45138cbe0fdc75cf527c8fdb4efe3b1fb5bd",
-      "target_sha256": "99ce9f389b1a3d3df51e46ab480a45138cbe0fdc75cf527c8fdb4efe3b1fb5bd",
+      "target_normalized_sha256": "4756389823cc03a6bd3e47b05b4e80076c10e30ef4e7c0392a4ff5eec18183fd",
+      "target_sha256": "4756389823cc03a6bd3e47b05b4e80076c10e30ef4e7c0392a4ff5eec18183fd",
       "transform": "UTF-8 without BOM, LF newlines, standalone ownership and links; product package behavior unchanged"
     },
     {

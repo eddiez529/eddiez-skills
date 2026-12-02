@@ -10,7 +10,7 @@ Practical coding-agent Skills built while maintaining long-running personal proj
 |---|---|---|
 | [Work Charter](docs/skills/work-charter/README.md) | You need to coordinate work or hand it off across sessions. | [v0.13.1](https://github.com/eddiez529/eddiez-skills/releases/tag/work-charter-v0.13.1) |
 | [Project Docs](docs/skills/manage-project-docs/README.md) | A new session needs to find what changed, what was verified, and what comes next. | [v0.7.0](https://github.com/eddiez529/manage-project-docs/releases/tag/v0.7.0) |
-| [Use PowerShell Safely](docs/skills/use-powershell-safely/README.md) | A Windows command crosses PowerShell, another program, or WSL. | [v0.3.6](https://github.com/eddiez529/use-powershell-safely/releases/tag/v0.3.6) |
+| [Use PowerShell Safely](docs/skills/use-powershell-safely/README.md) | A Windows command crosses PowerShell, another program, or WSL. | [v0.3.7](https://github.com/eddiez529/eddiez-skills/releases/tag/use-powershell-safely-v0.3.7) |
 
 ## Featured: Work Charter
 

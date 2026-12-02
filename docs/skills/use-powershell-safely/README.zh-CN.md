@@ -2,7 +2,7 @@
 
 [English](README.md) | **简体中文**
 
-**最新正式版：** [v0.3.6](https://github.com/eddiez529/use-powershell-safely/releases/tag/v0.3.6) · `main` 补充了后台与非交互进程默认无可见窗口 · [全部发布](https://github.com/eddiez529/use-powershell-safely/releases) · [设计说明](https://github.com/eddiez529/use-powershell-safely/blob/2f706f427340a976619cd60da6695af7a4e2f59e/docs/skills/use-powershell-safely/DESIGN.md) · [当前状态](https://github.com/eddiez529/use-powershell-safely/blob/2f706f427340a976619cd60da6695af7a4e2f59e/docs/skills/use-powershell-safely/STATE.md)
+**最新正式版：** [v0.3.7](https://github.com/eddiez529/eddiez-skills/releases/tag/use-powershell-safely-v0.3.7) · [全部发布](https://github.com/eddiez529/eddiez-skills/releases) · [设计说明](https://github.com/eddiez529/use-powershell-safely/blob/2f706f427340a976619cd60da6695af7a4e2f59e/docs/skills/use-powershell-safely/DESIGN.md) · [当前状态](https://github.com/eddiez529/use-powershell-safely/blob/2f706f427340a976619cd60da6695af7a4e2f59e/docs/skills/use-powershell-safely/STATE.md)
 
 **帮助 AI 在 Windows 上把命令执行对。**
 
@@ -52,10 +52,10 @@ $use-powershell-safely
 
 可安装的 Skill 包位于 [`skills/use-powershell-safely/`](../../../skills/use-powershell-safely)。
 
-检出已发布的版本标签（如 [`v0.3.6`](https://github.com/eddiez529/use-powershell-safely/releases/tag/v0.3.6)）并核对提交后，使用 [`scripts/manage_install.py`](https://github.com/eddiez529/use-powershell-safely/blob/v0.3.6/scripts/manage_install.py) 安装。变更类命令默认只做 dry-run 预演；确认版本、目标路径以及从 GitHub Release 独立核对的 package tree 无误后，再在命令末尾加上 `--apply` 执行：
+检出已发布的版本标签（如 [`use-powershell-safely-v0.3.7`](https://github.com/eddiez529/eddiez-skills/releases/tag/use-powershell-safely-v0.3.7)）并核对提交后，使用 [`scripts/use-powershell-safely/manage_install.py`](https://github.com/eddiez529/eddiez-skills/blob/use-powershell-safely-v0.3.7/scripts/use-powershell-safely/manage_install.py) 安装。变更类命令默认只做 dry-run 预演；确认版本、目标路径以及从 GitHub Release 独立核对的 package tree 无误后，再在命令末尾加上 `--apply` 执行：
 
 ```text
-python -B scripts/manage_install.py install --source . --destination "<destination>" --expected-version 0.3.6 --trusted-target-package-tree <verified-release-package-tree>
+python -B scripts/use-powershell-safely/manage_install.py install --source . --destination "<destination>" --expected-version 0.3.7 --trusted-target-package-tree <verified-release-package-tree>
 ```
 
 更新、回退、卸载与仓库验证命令详见[当前状态](https://github.com/eddiez529/use-powershell-safely/blob/2f706f427340a976619cd60da6695af7a4e2f59e/docs/skills/use-powershell-safely/STATE.md)与[验证范围](https://github.com/eddiez529/use-powershell-safely/blob/2f706f427340a976619cd60da6695af7a4e2f59e/docs/skills/use-powershell-safely/VERIFICATION.md)。

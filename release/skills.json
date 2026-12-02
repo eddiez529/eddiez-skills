@@ -21,10 +21,10 @@
       "repository": "eddiez529/use-powershell-safely"
     },
     "stable": {
-      "commit": "ac5e422cf1732d50e5b0ac6a54805039ba98a108",
-      "ref": "v0.3.6",
-      "repository": "eddiez529/use-powershell-safely",
-      "tree": "3e5e3f6463ad582e1279a94e27c36b07225127e2"
+      "commit": "6a094837dde4276c4affade135fee5c433c672f7",
+      "ref": "use-powershell-safely-v0.3.7",
+      "repository": "eddiez529/eddiez-skills",
+      "tree": "30a33221ee2da12dbb9e51867e8edb037e64db57"
     }
   },
   "work-charter": {

@@ -2,7 +2,7 @@
 
 **English** | [简体中文](README.zh-CN.md)
 
-**Latest release:** [v0.3.6](https://github.com/eddiez529/use-powershell-safely/releases/tag/v0.3.6) · `main` adds a windowless default for background and non-interactive processes · [Releases](https://github.com/eddiez529/use-powershell-safely/releases) · [Design](https://github.com/eddiez529/use-powershell-safely/blob/2f706f427340a976619cd60da6695af7a4e2f59e/docs/skills/use-powershell-safely/DESIGN.md) · [State](https://github.com/eddiez529/use-powershell-safely/blob/2f706f427340a976619cd60da6695af7a4e2f59e/docs/skills/use-powershell-safely/STATE.md)
+**Latest release:** [v0.3.7](https://github.com/eddiez529/eddiez-skills/releases/tag/use-powershell-safely-v0.3.7) · [Releases](https://github.com/eddiez529/eddiez-skills/releases) · [Design](https://github.com/eddiez529/use-powershell-safely/blob/2f706f427340a976619cd60da6695af7a4e2f59e/docs/skills/use-powershell-safely/DESIGN.md) · [State](https://github.com/eddiez529/use-powershell-safely/blob/2f706f427340a976619cd60da6695af7a4e2f59e/docs/skills/use-powershell-safely/STATE.md)
 
 **Help AI run commands reliably on Windows.**
 
@@ -52,10 +52,10 @@ Pinpoint which step failed and show the evidence before proposing a fix.
 
 The installable Skill package lives in [`skills/use-powershell-safely/`](../../../skills/use-powershell-safely).
 
-To install from a verified checkout of a published tag (such as [`v0.3.6`](https://github.com/eddiez529/use-powershell-safely/releases/tag/v0.3.6)), run [`scripts/manage_install.py`](https://github.com/eddiez529/use-powershell-safely/blob/v0.3.6/scripts/manage_install.py). Mutating commands are dry-runs by default—review the version, destination, and independently verified package tree from the GitHub Release, then add `--apply` when ready:
+To install from a verified checkout of a published tag (such as [`use-powershell-safely-v0.3.7`](https://github.com/eddiez529/eddiez-skills/releases/tag/use-powershell-safely-v0.3.7)), run [`scripts/use-powershell-safely/manage_install.py`](https://github.com/eddiez529/eddiez-skills/blob/use-powershell-safely-v0.3.7/scripts/use-powershell-safely/manage_install.py). Mutating commands are dry-runs by default—review the version, destination, and independently verified package tree from the GitHub Release, then add `--apply` when ready:
 
 ```text
-python -B scripts/manage_install.py install --source . --destination "<destination>" --expected-version 0.3.6 --trusted-target-package-tree <verified-release-package-tree>
+python -B scripts/use-powershell-safely/manage_install.py install --source . --destination "<destination>" --expected-version 0.3.7 --trusted-target-package-tree <verified-release-package-tree>
 ```
 
 Update, rollback, uninstall, and repository test commands are documented in [State](https://github.com/eddiez529/use-powershell-safely/blob/2f706f427340a976619cd60da6695af7a4e2f59e/docs/skills/use-powershell-safely/STATE.md) and [Verification](https://github.com/eddiez529/use-powershell-safely/blob/2f706f427340a976619cd60da6695af7a4e2f59e/docs/skills/use-powershell-safely/VERIFICATION.md).
