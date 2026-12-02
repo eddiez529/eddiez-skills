@@ -18,7 +18,7 @@ ROOT = Path(__file__).resolve().parents[1]
 PRODUCT = 'work-charter'
 BASELINE = '80910a8b2375a11be897e9660c4b00a06d00dd13'
 EXPECTED_SOURCE_TREE = '2ec2574116a9b2c4e8ec9a1bb4cb2636cb6279af'
-EXPECTED_SOURCE_MAPPING_SHA256 = '4314311fe078cde9f95dd8213ef4e596a3225472070b3df6d379f516ea5e63a7'
+EXPECTED_SOURCE_MAPPING_SHA256 = 'd5e0a30a4532f03d6f45906a15992a2552b2b64f9bac482f0144f28a27486626'
 EXPECTED_PACKAGE_COUNT = 8
 EXPECTED_CASES = set(['cold-resume.md', 'small-task-stays-flat.md', 'work-charter-entry.md', 'work-charter-midstream.md', 'work-charter-planner-executor.md', 'work-charter-recovery-integrity.md', 'work-charter-role-model-configuration.md', 'work-charter-selection.md', 'work-charter-standard.md'])
 EXPECTED_FIXTURES = set(['cold-resume', 'small-task-stays-flat', 'work-charter-entry', 'work-charter-loop', 'work-charter-recovery-integrity', 'work-charter-standard'])
@@ -1629,8 +1629,15 @@ def main() -> int:
         failures.append("package path set or file count mismatch")
     skills_root = ROOT / "skills"
     skills = {path.name for path in skills_root.iterdir() if path.is_dir()} if skills_root.is_dir() else set()
-    if skills != {PRODUCT}:
-        failures.append(f"unexpected Skill roots: {sorted(skills)}")
+    from check_skill_packages import check_packages, read_json
+
+    try:
+        catalog = read_json(ROOT / "release" / "skills.json")
+        if skills != set(catalog):
+            failures.append(f"unexpected Skill roots: {sorted(skills)}")
+        failures.extend(check_packages(ROOT, catalog=catalog))
+    except (OSError, ValueError, TypeError) as error:
+        failures.append(f"Skill catalog unreadable: {error}")
 
     cases_root = ROOT / "evals" / "cases"
     fixtures_root = ROOT / "evals" / "fixtures"

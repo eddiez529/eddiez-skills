@@ -1,63 +1,72 @@
 # Work Charter
 
-Current source: v0.13.0. [State](STATE.md#current-candidate) identifies the candidate and [Verification](VERIFICATION.md#current-candidate) defines its evidence scope.
+**English** | [简体中文](README.zh-CN.md)
 
-## Retained Documentation
+**Latest release:** [v0.13.0](https://github.com/eddiez529/eddiez-skills/releases/tag/v0.13.0) · `main` adds clearer Team planning and review ownership · [Design](DESIGN.md) · [State](STATE.md) · [Verification](VERIFICATION.md)
 
-The historical [v0.11.1 source follow-up](STATE.md#v0111-source-follow-up) adds optional
-knowledge cooperation and a shared user-confirmation protection. Its
-[candidate](../../../release/v0.11.1-candidate.json) records the pre-effect source identity.
+Long-running coding projects rarely stall on the first prompt—they stall three sessions later, when context drifts, parallel branches collide, or nobody is sure who owns the review.
 
-The [v0.11.0 revision](STATE.md#v0110-current-work)
-reorganizes portable workflow and host responsibilities without adding step gates.
-[v0.11.0 publication](https://github.com/eddiez529/work-charter/releases/tag/v0.11.0) was verified on 2026-11-07. The
-[candidate](../../../release/v0.11.0-candidate.json) is a pre-effect snapshot;
-State and Verification own actual review and managed-installation evidence.
-Model policy is optional for new use unless explicitly selected. Existing selected
-policies, complete model values, frozen combinations and genuine limits remain.
+**Work Charter** is a standalone collaboration Skill (distributed in Codex Skill format, with no private global rules or host-specific task API required). It gives a project a lightweight working agreement so work keeps moving across handoffs and through to delivery. Ordinary small tasks do not need a Charter at all.
 
-[简体中文](README.zh-CN.md)
+## Two ways to work
 
-Bounds consequential work by outcome, authority, evidence, recovery,
-independent review, and proportional coordination.
+Start with the lightest setup that fits the task—extra roles and handoffs have real cost.
 
-The canonical package is [`skills/work-charter/`](../../../skills/work-charter/). See
-[Design](DESIGN.md) for the product boundary, [State](STATE.md) for the current
-standalone lifecycle, and [Verification](VERIFICATION.md) for evidence and
-limits.
+| Mode | How it works | When to use it |
+|---|---|---|
+| **Direct** | One delivery owner (`D`) handles investigation, implementation, checks, and fixes end to end. Add a recovery checkpoint or independent review only when the task calls for it. | Most single-thread work, including sustained tasks that only need a focused second pair of eyes. |
+| **Team** | An orchestrator (`O`) sets direction, coordinates dependencies, and owns integration; one or more delivery owners (`D`) build and repair their own workstreams; an independent reviewer (`R`) checks plans and implementations where needed. | Multi-workstream projects where steering priorities and implementing code belong in separate threads. |
 
-## Historical evidence
+On `main`, Team agreements spell out planning and review ownership explicitly: `O` owns cross-workstream plans and integration, each `D` owns and fixes its assigned workstream, and one continuing `R` reviews related plans and code without authoring the fixes itself.
 
-The [unreleased v0.6.7 evidence-scope candidate](STATE.md#unreleased-evidence-scope-revision)
-has its own package binding; its changed bytes do not reuse v0.6.6 qualification.
+## What one agreement settles
 
-The released [`v0.6.5` candidate](../../../release/v0.6.5-candidate.json)
-adjusts approved level-role reasoning defaults. It retains lightweight entry from
-[v0.6.4](../../../release/v0.6.4-candidate.json), loads the shorter shared body and
-relevant details when needed, and reassesses material changes without adopting
-a level for the user. It preserves approved Charter reuse and shared review,
-authority and recovery boundaries; see
-[historical v0.6.5 state](STATE.md#current-v065-local-candidate).
-[Current source](STATE.md#current-candidate) and
-[v0.11.0 installation/publication evidence](STATE.md#v0110-current-work) are separate.
+Instead of running a fixed questionnaire, Work Charter reuses facts already in the repo and asks only what changes the arrangement:
 
-The package originated at source commit
-`80910a8b2375a11be897e9660c4b00a06d00dd13`. Immutable `v0.5.0` source evidence
-binds accepted commit `8bf9f130598fbf1b9170dd0c082e3e8fb78d6c0d`, ten
-completed review rounds, Planner acceptance, and exact deterministic evidence.
-The prior v0.6.0 package added a backward-compatible level-by-actual-role
-configuration extension as the local
-[`v0.6.0` candidate](../../../release/v0.6.0-candidate.json).
-It does not inherit v0.5.0 acceptance. Installation, consumer integration, and
-runtime evidence remain separate. That historical SOURCE qualification matched the v0.6.0
-package tree and digest to its descriptor; [Verification](VERIFICATION.md)
-records the input-bound checks. R12 completed with no new findings and Planner
-accepted the uncommitted frozen source checkpoint; [State](STATE.md#accepted-v060-source-checkpoint)
-records the scope and identity. The descriptor remains its pre-review snapshot.
-This does not establish a commit, local release readiness, installation, or
-global adoption; its acceptance-record changes also passed separate checks and Planner
-verification. This history does not qualify later inputs, including v0.6.6.
+- **Continuity:** Whether the work stays in the current thread or needs a durable checkpoint to resume cleanly later.
+- **Review:** Which plan, direction, or implementation change needs independent review before moving on.
+- **Autonomy:** How far already-approved work can keep going before pausing for your decision.
+- **Real boundaries:** Permissions, writable surfaces (one writer per overlapping file or shared resource), data, cost, and external effects.
 
-The candidate also supplies approved package level defaults and contract/role/task
-prompt construction with supported model deltas. General user configuration
-keeps priority over package levels; see [configuration](../../../README.md#role-model-configuration).
+## A quick example
+
+Suppose you are adding a new module across backend logic, UI, and documentation over several days.
+
+You start in **Team**: `O` locks down the interface contract and integration order, two delivery threads each own their piece without editing the same files, and one independent `R` checks the plan up front and reviews each branch before integration. When a small standalone bugfix comes up the next week, you stay in **Direct** inside a single thread.
+
+## Get started
+
+Starting a multi-session project:
+
+```text
+$work-charter
+This project will take several conversations to finish.
+Recommend Direct or Team for the work ahead, and outline the deliverables,
+review plan, recovery checkpoint, and real boundaries before we start.
+```
+
+Picking up where a previous session left off:
+
+```text
+Continue under our approved Work Charter.
+Check the current state first, then proceed with the next authorized step.
+```
+
+If you also want structured handoff notes and living runbooks inside the repo, Work Charter pairs naturally with [Project Docs](../manage-project-docs/README.md)—though either Skill works completely on its own.
+
+## Install and optional model presets
+
+The installable Skill package lives in [`skills/work-charter/`](../../../skills/work-charter).
+
+For managed install, update, or rollback, check out a published Release tag (such as [`v0.13.0`](https://github.com/eddiez529/eddiez-skills/releases/tag/v0.13.0)) and run [`scripts/manage_install.py`](../../../scripts/manage_install.py). All mutating commands run as a dry-run by default; pass `--destination`, `--expected-version`, and the package tree hash verified independently from the GitHub Release (`--trusted-target-package-tree`), then add `--apply` once the plan looks right.
+
+Role-model configuration is optional—by default, Work Charter uses whatever model selection your host permits. If you want per-role defaults, see [`role-models.default.yaml`](../../../skills/work-charter/assets/role-models.default.yaml); you can override them in `~/.config/work-charter/role-models.yaml`.
+
+## More details
+
+Older agreements (`L0`–`L4` and earlier schemas) continue to work unchanged unless you decide to migrate them. Full technical rules, compatibility notes, repository verification scripts, and historical release records live in the repository docs:
+
+- [Design & architecture](DESIGN.md)
+- [Current state & migration notes](STATE.md)
+- [Verification & evidence](VERIFICATION.md)
+- [Evaluation scenarios](../../../evals/README.md) · [Changelog](../../../CHANGELOG.md) · [Provenance](../../../PROVENANCE.md)

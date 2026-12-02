@@ -1,49 +1,72 @@
 # Work Charter
 
-当前源码为 v0.13.0。[状态](STATE.md#current-candidate)标识候选，[验证](VERIFICATION.md#current-candidate)说明证据范围。
+[English](README.md) | **简体中文**
 
-## 历史文档
+**最新正式版：** [v0.13.0](https://github.com/eddiez529/eddiez-skills/releases/tag/v0.13.0) · `main` 补充明确了 Team 的计划与审查归属 · [设计说明](DESIGN.md) · [当前状态](STATE.md) · [验证范围](VERIFICATION.md)
 
-历史[v0.11.1源码补充](STATE.md#v0111-source-follow-up)加入可选知识协作和共同的用户规则确认保护。
-[候选](../../../release/v0.11.1-candidate.json)记录应用前的源码身份。
+长期的 AI 编程项目很少卡在第一轮提示词，往往卡在三四轮对话之后——上下文走样、并行分支互相撞车，或者谁来把关、谁来返工说不清楚。
 
-[v0.11.0修订](STATE.md#v0110-current-work)重组公开通用流程与宿主职责。
-[v0.11.0发布](https://github.com/eddiez529/work-charter/releases/tag/v0.11.0)于2026-11-07读回确认。
-[候选](../../../release/v0.11.0-candidate.json)保留实施前快照，实际审查与受管安装证据由State和Verification承接。
-新使用默认不要求模型策略；明确选择后按该策略执行。旧合同已选策略、完整模型值、冻结组合及真实边界保留。
+**Work Charter** 是一个可独立使用的协作 Skill（以 Codex Skill 格式分发，不依赖私有全局规则或特定宿主的任务 API）。它帮项目立一份轻量的工作约定，让跨会话、跨角色的开发能顺利交接并推进到交付。普通小任务不需要启用它。
 
-[English](README.md)
+## 两种工作方式
 
-Work Charter 以 outcome、authority、evidence、recovery、independent review 与
-proportional coordination 约束有后果的工作。
+优先选够用的最简安排——每多拆一个角色、多一次交接，都会带来真实的沟通和上下文成本。
 
-规范产品包位于 [`skills/work-charter/`](../../../skills/work-charter/)。[设计](DESIGN.md)
-说明产品边界，[状态](STATE.md)说明当前独立仓库生命周期，[验证](VERIFICATION.md)
-记录证据和限制。
+| 方式 | 怎么协作 | 适合什么情况 |
+|---|---|---|
+| **Direct** | 一位交付负责人（`D`）从调研、实现、自检跟到修复和交付；只在任务确有需要时，才补上持久恢复点或独立审查。 | 大多数单线任务，包括周期较长、但只需针对性复核的工作。 |
+| **Team** | 一位统筹人（`O`）定方向、理依赖并负责集成；一位或多位交付负责人（`D`）各自推进和修复负责的工作线；一位独立审查人（`R`）按需检查方案与实现。 | 方向协调和具体实现更适合拆成独立线程的多线并行项目。 |
 
-## 历史证据
+`main` 分支进一步把 Team 里的计划与审查归属写清：`O` 负责跨线方案与集成安排，各条线的 `D` 负责本线实现与返工，同一位持续跟进的 `R` 负责对照方案和代码做独立复核，但自己不代写修复。
 
-[尚未发布的 v0.6.7 证据范围候选](STATE.md#unreleased-evidence-scope-revision)单独绑定包身份，
-变更后的源码不能沿用 v0.6.6 的资格证据。
+## 一份约定解决什么问题
 
-已发布的 [`v0.6.5` 候选](../../../release/v0.6.5-candidate.json)调整已批准级别模型推理默认值，
-保留 [v0.6.4](../../../release/v0.6.4-candidate.json) 的轻量入口，
-需要时加载精简共同正文与相关细节，并对材料变化主动复评，不代替用户选级。
-已批准 Charter 的复用和共同审查、权限、恢复边界保留；
-参见[历史 v0.6.5 状态](STATE.md#current-v065-local-candidate)。
-[当前源码](STATE.md#current-candidate)与
-[v0.11.0安装、发布证据](STATE.md#v0110-current-work)分别记录。
+Work Charter 不走固定问卷。它会先复用仓库里已有的事实和决定，只补问真正会改变工作安排的事项：
 
-package 起源于源提交 `80910a8b2375a11be897e9660c4b00a06d00dd13`。不可变 `v0.5.0`
-source 证据绑定已接受 commit `8bf9f130598fbf1b9170dd0c082e3e8fb78d6c0d`、十轮已完成
-review、Planner 验收与 exact deterministic evidence。此前 v0.6.0 package 增加向后兼容的
-“级别 × 实际职责”配置扩展，形成本地
-[`v0.6.0` 候选](../../../release/v0.6.0-candidate.json)，不继承 v0.5.0 的验收。
-安装、consumer 接入与 runtime 证据仍是独立边界。该历史 SOURCE qualification 核对 v0.6.0
-package tree、digest 与对应描述文件；[历史验证](VERIFICATION.history-through-v0111.md)保留当时的输入检查。
-R12 已完成且无新增 findings，Planner 已接受未提交的冻结源码检查点；
-[状态记录](STATE.md#accepted-v060-source-checkpoint)明确范围和身份。描述文件保留审查前快照。
-这不表示已提交、local release ready、安装或全局生效；其验收记录差异也已单独验证并通过 Planner 核对；这些历史结果不覆盖 v0.6.6 等后续输入。
+- **怎么接续**：只在当前会话里做完，还是留下持久检查点方便之后接手。
+- **怎么审查**：哪些方案、方向或实现改动需要独立复核后再继续。
+- **推进到哪**：已批准的工作可以连续推进到什么位置，哪些决定必须停下来问你。
+- **真实边界**：权限、可写入范围（同一共享文件或资源只保留一位写者）、数据、成本和外部影响。
 
-候选同时包含已批准的包内级别默认及共同合同/实际职责/本次任务/必要模型适配的提示词方法。
-用户通用配置优先于包内级别覆盖；参见[配置说明](../../../README.zh-CN.md#role-model-配置)。
+## 一个具体例子
+
+假设你要花几天时间给项目加一个跨后端、界面和文档的新模块。
+
+一开始可以走 **Team**：由 `O` 先定好接口边界和集成顺序，两条交付线各自负责对应模块、互不踩同一个文件，同一位独立 `R` 在动手前审一次方案、合入前再审代码。等下周遇到一个边界清晰的小修小补，直接切回单线程 **Direct** 处理就行。
+
+## 开始使用
+
+启动一个需要跨几次对话推进的项目：
+
+```text
+$work-charter
+这个项目需要分几次对话完成。
+请根据接下来的工作量推荐 Direct 或 Team，动手前先列出交付物、
+审查安排、恢复检查点和需要守住的边界。
+```
+
+接着上一轮已批准的约定继续推进：
+
+```text
+按现有已批准的 Work Charter 继续项目。
+先核对当前状态，再推进下一项已授权的工作。
+```
+
+如果你还希望把交接信息、决策和踩坑记录持续沉淀进仓库文档，Work Charter 可以自然配合 [Project Docs](../manage-project-docs/README.zh-CN.md) 使用；两者也都能完全独立运行。
+
+## 安装与可选模型配置
+
+可安装的 Skill 包位于 [`skills/work-charter/`](../../../skills/work-charter)。
+
+如需托管安装、更新或回退，请检出已发布的版本标签（如 [`v0.13.0`](https://github.com/eddiez529/eddiez-skills/releases/tag/v0.13.0)），使用 [`scripts/manage_install.py`](../../../scripts/manage_install.py)。变更类命令默认只做 dry-run 预演；传入 `--destination`、`--expected-version` 以及从 GitHub Release 独立核对的 package tree 哈希（`--trusted-target-package-tree`），确认计划无误后再加 `--apply` 执行。
+
+角色模型配置是可选项——默认直接使用宿主允许的模型设置。如果想按职责指定预设，可参考 [`role-models.default.yaml`](../../../skills/work-charter/assets/role-models.default.yaml)，并在 `~/.config/work-charter/role-models.yaml` 中按需覆盖。
+
+## 更多资料
+
+旧版约定（`L0`–`L4` 及早期格式）在你主动决定迁移前都会照常有效。完整设计、兼容说明、校验脚本与历史发布记录见仓库文档：
+
+- [设计与架构说明](DESIGN.md)
+- [当前状态与迁移说明](STATE.md)
+- [验证范围与证据记录](VERIFICATION.md)
+- [评估场景](../../../evals/README.md) · [更新日志](../../../CHANGELOG.md) · [来源映射](../../../PROVENANCE.md)

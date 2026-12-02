@@ -17,7 +17,7 @@ already loaded. Do not read this entire list before every edit.
 
 ## Scope and ownership
 
-- Treat `skills/work-charter/` as the only editable installable Skill source.
+- Keep each installable Skill under its own `skills/<slug>/` directory. Keep guides in `docs/skills/<slug>/`.
 - Keep this repository independently useful, installable, invokable, and evaluable.
 - Do not add an implicit dependency on another Skill repository.
 - Keep one repository writer and preserve unrelated dirty work.

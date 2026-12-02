@@ -1,0 +1,44 @@
+{
+  "manage-project-docs": {
+    "source": {
+      "candidate": "release/manage-project-docs/v0.7.0-candidate.json",
+      "commit": "f8b431c52ab46b6085fae36f645eda3983de95ee",
+      "package_path": "skills/manage-project-docs",
+      "repository": "eddiez529/manage-project-docs"
+    },
+    "stable": {
+      "commit": "f8b431c52ab46b6085fae36f645eda3983de95ee",
+      "ref": "v0.7.0",
+      "repository": "eddiez529/manage-project-docs",
+      "tree": "ab5dd190b1f647b620e635d2a010a8cdfa69aa9b"
+    }
+  },
+  "use-powershell-safely": {
+    "source": {
+      "candidate": "release/use-powershell-safely/v0.3.7-candidate.json",
+      "commit": "2f706f427340a976619cd60da6695af7a4e2f59e",
+      "package_path": "skills/use-powershell-safely",
+      "repository": "eddiez529/use-powershell-safely"
+    },
+    "stable": {
+      "commit": "ac5e422cf1732d50e5b0ac6a54805039ba98a108",
+      "ref": "v0.3.6",
+      "repository": "eddiez529/use-powershell-safely",
+      "tree": "3e5e3f6463ad582e1279a94e27c36b07225127e2"
+    }
+  },
+  "work-charter": {
+    "source": {
+      "candidate": "release/work-charter/v0.13.1-candidate.json",
+      "commit": "ef1863ac80eaf17d0e48c461fa4b7aeab11636cc",
+      "package_path": "skills/work-charter",
+      "repository": "eddiez529/work-charter"
+    },
+    "stable": {
+      "commit": "163fccb7b3d8c2667bc8c6b0df0a18506679b84c",
+      "ref": "v0.13.0",
+      "repository": "eddiez529/eddiez-skills",
+      "tree": "53f0520c865046675471de3475de0fa131879357"
+    }
+  }
+}

@@ -589,7 +589,9 @@ def receipt_file_set(files):
 
 def candidate_metadata(source, expected_version):
     source = resolved(source)
-    path = source / "release" / f"v{expected_version}-candidate.json"
+    name = f"v{expected_version}-candidate.json"
+    scoped = source / "release" / "work-charter" / name
+    path = scoped if scoped.exists() else source / "release" / name
     try:
         raw = path.read_bytes()
         value = json.loads(raw.decode("utf-8"))

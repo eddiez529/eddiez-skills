@@ -144,7 +144,8 @@ class InventoryTests(unittest.TestCase):
             install.candidate_file_set(metadata)
 
     def test_current_candidate_matches_actual_package(self):
-        metadata = install.candidate_metadata(ROOT, "0.12.1")
+        pointer = core.load_json(ROOT / "release/current.json")
+        metadata = install.candidate_metadata(ROOT, pointer["version"])
         _, files, tree = install.package_files(ROOT, metadata, metadata["package"]["tree"])
         self.assertEqual(set(files), install.EXPECTED_FILES)
         self.assertEqual(tree, metadata["package"]["tree"])
